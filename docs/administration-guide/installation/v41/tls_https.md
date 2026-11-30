@@ -3,7 +3,7 @@ title: TLS and HTTPS
 summary: Enable HTTPS and manage TLS certificates
 layout: default
 nav_exclude: true
-parent: Installation Steps
+parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 version: "v41"
 permalink: /administration-guide/steps/tls_https/v41

@@ -4,7 +4,7 @@ layout: default
 summary: Configuring more advanced settings
 status: In progress
 nav_exclude: true
-parent: Installation Steps
+parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/advanced_configuration/v41
 version: "v41"

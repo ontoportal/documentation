@@ -4,7 +4,7 @@ layout: default
 summary: Configuring your system to run AllegroGraph
 status: Needs revision
 nav_exclude: true
-parent: Installation Steps
+parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/allegrograph_configuration/v41
 version: "v41"
