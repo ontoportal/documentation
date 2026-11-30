@@ -1,7 +1,7 @@
 ---
 title: Installation Methods
 layout: default
-summary: Docker, Kubernetes or Virtual Appliance, and who each one is for
+summary: Containers or Virtual Appliance, and who each one is for
 status: Ready
 nav_order: 3
 parent: General Information
