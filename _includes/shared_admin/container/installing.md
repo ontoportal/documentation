@@ -1,4 +1,4 @@
-# Installing
+# Installing with Docker Compose
 
 ## Requirements
 
@@ -37,10 +37,10 @@ The portal is then available at:
 | `./ontoportal start [api\|ui]` | Start the whole portal, or only the API or the web interface |
 | `./ontoportal stop [api\|ui]` | Stop the containers |
 | `./ontoportal logs api\|ui` | Show the logs of the API or the web interface |
-| `./ontoportal update [api\|ui]` | Pull the latest images (see [Upgrading]({{site.baseurl}}/administration-guide/docker/upgrading)) |
+| `./ontoportal update [api\|ui]` | Pull the latest images (see [Upgrading]({{site.baseurl}}/administration-guide/container/upgrading)) |
 | `./ontoportal clean [-f]` | Remove all containers **and data volumes** (local testing only) |
 | `./ontoportal help` | List the commands |
 
 ## Next steps
 
-Set the portal name, URLs and image versions in [Configuration]({{site.baseurl}}/administration-guide/docker/configuration), then [TLS and HTTPS]({{site.baseurl}}/administration-guide/docker/tls_https) for a public portal.
+Set the portal name, URLs and image versions in [Configuration]({{site.baseurl}}/administration-guide/container/configuration), then [TLS and HTTPS]({{site.baseurl}}/administration-guide/container/tls_https) for a public portal.

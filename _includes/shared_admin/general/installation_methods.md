@@ -1,22 +1,20 @@
 # Installation Methods
 
-OntoPortal can be installed in three ways.
+OntoPortal can be installed in two ways.
 
 | Method | For | Where to start |
 |---|---|---|
-| **Docker** | New installations | [Docker Installation]({{site.baseurl}}/administration-guide/docker/) |
-| **Kubernetes** | Larger deployments that already run Kubernetes | [`ontoportal-deployment`](https://github.com/ontoportal/ontoportal-deployment) (access on request at <{{site.support_email}}>) |
+| **Containers** (Docker Compose or Kubernetes) | New installations | [Container Installation]({{site.baseurl}}/administration-guide/container/) |
 | **Virtual Appliance** | Existing installations | [Virtual Appliance Installation]({{site.baseurl}}/administration-guide/steps/) |
 
 The Virtual Appliance remains supported for existing installations. New installations should use Docker.
 
-## Docker
+## Containers
 
-The [`ontoportal_docker`]({{site.docker_repo}}) repository runs a complete portal with Docker Compose: the API, the web interface, the scheduled jobs (`ncbo_cron`) and their services (triple store, Solr, Redis, MySQL, memcached), behind an nginx reverse proxy. It uses the published OntoPortal images, so no code is built on the server. See [Docker Installation]({{site.baseurl}}/administration-guide/docker/).
+The API, the web interface, the scheduled jobs (`ncbo_cron`) and their services run from published images, so no code is built on the server. They can be run:
 
-## Kubernetes
-
-The [`ontoportal-deployment`](https://github.com/ontoportal/ontoportal-deployment) repository provides resources to deploy the same containers on Kubernetes, for deployments that need to scale. It requires familiarity with container orchestration. Access to this repository is limited: contact <{{site.support_email}}>.
+- with **Docker Compose**, on a single server: the [`ontoportal_docker`]({{site.docker_repo}}) repository runs a complete portal behind an nginx reverse proxy. See [Installing with Docker Compose]({{site.baseurl}}/administration-guide/container/installing).
+- on **Kubernetes**, for deployments that need to scale: see [Deploying on Kubernetes]({{site.baseurl}}/administration-guide/container/kubernetes).
 
 ## Virtual Appliance
 
