@@ -15,7 +15,7 @@ version: "v32"
 Installation and maintenance documentation for OntoPortal. It focuses on system administration.
 This software is provided by the <a href="https://ontoportal.org">OntoPortal Alliance</a>. 
 
-OntoPortal can be installed with Docker, on Kubernetes, or from the {{site.opva}}. The Virtual Appliance remains supported for existing installations. New installations should use Docker. See [Installation Methods]({{site.baseurl}}/administration-guide/general/installation_methods) to compare them.
+OntoPortal can be installed from containers (Docker Compose or Kubernetes) or from the {{site.opva}}. The Virtual Appliance remains supported for existing installations. New installations should use Docker. See [Installation Methods]({{site.baseurl}}/administration-guide/general/installation_methods) to compare them.
 
 This software is provided by the <a href="https://bmir.stanford.edu">Stanford Center for Biomedical Informatics Research</a> (BMIR) and the <a href="https://ontoportal.org">OntoPortal Alliance</a>.
 

@@ -4,7 +4,7 @@
 
 ## Pinned versions
 
-When the images are pinned to a release (`API_TAG`, `NCBO_CRON_TAG`, `UI_TAG` in `.env`, see [Configuration]({{site.baseurl}}/administration-guide/docker/configuration)), change these tags and run:
+When the images are pinned to a release (`API_TAG`, `NCBO_CRON_TAG`, `UI_TAG` in `.env`, see [Configuration]({{site.baseurl}}/administration-guide/container/configuration)), change these tags and run:
 
 ```bash
 ./ontoportal start --no-provision
