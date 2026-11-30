@@ -21,6 +21,7 @@ opva: OntoPortal Virtual Appliance
 opva_version: Virtual Appliance 4.1
 release_version: Release 4.1
 opa: OntoPortal Alliance
+docker_repo: https://github.com/agroportal/ontoportal_docker  # moves to ontoportal/ once the forks are reorganised
 support_email: support@ontoportal.org  # for dev support only, not for end user support
 twitter_username: ontoportal
 github_username:  ontoportal

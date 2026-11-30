@@ -3,8 +3,8 @@ title: Appliance Upgrade
 layout: default
 summary: Procedure for upgrading Appliance to new version
 status: Pending
-nav_order: 7
-parent: System Management
+nav_order: 9
+parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/management/appliance_upgrade
 version: "v32"

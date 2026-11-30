@@ -3,7 +3,7 @@ title: Licensing
 layout: default
 summary: How we license the Virtual Appliance
 status: Ready
-nav_order: 3
+nav_order: 4
 parent: General Information
 grand_parent: Administration Guide
 permalink: /administration-guide/general/licensing

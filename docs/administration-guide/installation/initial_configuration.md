@@ -4,7 +4,7 @@ layout: default
 summary: Configuring settings after installation
 status: Needs Revision
 nav_order: 3
-parent: Installation Steps
+parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/initial_configuration
 version: "v32"
