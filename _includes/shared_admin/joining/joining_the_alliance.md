@@ -4,7 +4,7 @@ Joining the OntoPortal Alliance means setting up and operating your own portal b
 
 ## 0. Install OntoPortal and choose domain name
 
-Before customizing your portal, you first need to install your own instance of OntoPortal. See the [Installation Steps]({{site.baseurl}}/administration-guide/steps/) section for detailed instructions.
+Before customizing your portal, you first need to install your own instance of OntoPortal. See [Installation Methods]({{site.baseurl}}/administration-guide/general/installation_methods) to choose how to install it.
 
 In parallel, engage in the procedures to get a domain name for your portal. Your are going to need multiple sub-domains. For instance, if you choose myportal.eu, you will need at least: 
 * https://myportal.eu - for the Web application

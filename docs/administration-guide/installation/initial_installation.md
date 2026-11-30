@@ -4,7 +4,7 @@ layout: default
 summary: First steps to install your appliance
 status: Ready
 nav_order: 2
-parent: Installation Steps
+parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/initial_installation
 version: "v32"

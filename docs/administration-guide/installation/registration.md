@@ -4,7 +4,7 @@ layout: default
 summary: How to register your Appliance
 status: Ready
 nav_order: 5
-parent: Installation Steps
+parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/registration
 version: "v32"

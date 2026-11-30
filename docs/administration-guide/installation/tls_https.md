@@ -4,7 +4,7 @@ layout: default
 summary: Enable HTTPS and manage TLS certificates
 status: In progress
 nav_order: 5
-parent: Installation Steps
+parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/tls_https
 version: "v32"

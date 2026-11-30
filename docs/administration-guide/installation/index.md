@@ -1,9 +1,9 @@
 ---
-title: Installation Steps
+title: Virtual Appliance Installation
 layout: default
-summary: Key steps to install the OntoPortal Appliance
+summary: Installing and running the Virtual Appliance (existing installations)
 parent: Administration Guide
-nav_order: 3
+nav_order: 4
 has_children: true
 permalink: /administration-guide/steps/
 version: "v32"
