@@ -32,7 +32,7 @@ The OntoPortal software is distributed under the [BSD-2-Clause license](https://
 
 See the section [How to contribute to the doc]({{site.baseurl}}/developer-guide/how-to-contribute-doc), to know about maintaining and contributing to this documentation.
 
-OntoPortal Alliance is committed to fostering a welcoming community. View our [Code of Conduct]({{site.baseurl}}/developer-guide/code-of-conduct).
+OntoPortal Alliance is committed to fostering a welcoming community. View our [Contributing and Code of Conduct]({{site.baseurl}}/developer-guide/code-of-conduct).
 
 
 ### Contact
