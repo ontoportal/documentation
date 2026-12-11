@@ -21,7 +21,7 @@ The changelog can be found [here](https://github.com/ncbo/virtual_appliance/blob
 2. Execute the following:
 
 ```
-sudo su – ontoportal
+sudo su - ontoportal
 cd /srv/ontoportal/virtual_appliance/
 git pull
 cd /srv/ontoportal/virtual_appliance/deployment
@@ -38,7 +38,7 @@ A minor version update includes OS/library changes which require additional manu
 2. rename redis service instance
 3. checkout the updated branch of the virtual_appliance project:
 ```
-sudo su – ontoportal
+sudo su - ontoportal
 cd /srv/ontoportal/virtual_appliance/
 git fetch
 git branch -v -a

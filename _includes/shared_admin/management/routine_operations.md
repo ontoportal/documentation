@@ -15,7 +15,7 @@ and reparsing ontologies.
 
 #### How can I clear the memcached-based UI cache?
 
-If you are logged in as the admin user, simply visit http://{your_appliance_ip_or_domain_name}/admin and click the "Flush Memcache" button. There should be a response indicating success or failure.
+If you are logged in as the admin user, simply visit http://{your_appliance_ip_or_domain_name}/admin and click the "Flush UI cache" button. There should be a response indicating success or failure.
 
 ## Reset user's API key
 

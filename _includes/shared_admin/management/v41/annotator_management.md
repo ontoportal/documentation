@@ -21,8 +21,8 @@ look up the corresponding class information.
   * First the annotator cache is created in Redis (localhost:6379),
   * Then the dictionary.txt file is created from the annotator cache
 * To annotate text, the Annotator ruby lib (https://github.com/ncbo/ncbo_annotator):
-  * The annotator calls mgrep on port 5555
-  * Mgrep retrieves the mgrep ID (first column) from `/srv/ontoportal/data/mgrep/dictionary/dictionary.txt`
+  * The annotator calls mgrep on port 55555
+  * Mgrep retrieves the mgrep ID (first column) from `/srv/ontoportal/mgrep/dictionary/dictionary.txt`
   * Redis uses the mgrep ID to retrieve the class URI and other data (PREF or SYN, ontology URI)
 
 ## Operations
@@ -69,7 +69,7 @@ Running the generate cache cron job will create new entries in Redis
 using the prefix defined in the config file with `annotator_redis_alt_prefix`.
 
 The locations of the configuration files are:
-* `/opt/ontoportal/ncbo_cron/config/appliance.rb`
+* `/opt/ontoportal/ncbo_cron/config/config.rb`
 * `/opt/ontoportal/ontologies_api/current/config/environments/appliance.rb`
 
 To generate the cache on a new "alt" prefix while continuing to annotate
@@ -84,7 +84,7 @@ Annotator.config do |config|
 ### Generate the Redis cache and dictionary for all ontologies
 
 The following ncbo_cron job will generate the annotator cache in Redis,
-then generate the dictionary used by mgrep (in `/srv/ontoportal/data/mgrep/dictionary/dictionary.txt`).
+then generate the dictionary used by mgrep (in `/srv/ontoportal/mgrep/dictionary/dictionary.txt`).
 
 Be careful! It uses the _annotator_redis_alt_prefix_ to generate the cache,
 but the Redis _current_instance_ to generate the dictionary.
@@ -173,7 +173,7 @@ which it should be since it is in the STY ontology):
 
 AnnotatorPlus is an AgroPortal/SIFR service deployed as a proxy
 on the OntoPortal system in order to serve AnnotatorPlus annotations.
-It runs as a servlet on Tomcat 7.
+It runs as a servlet on Tomcat 9.
 
 The core services are provided by http://services.data.bioportal.lirmm.fr.
 
