@@ -23,7 +23,7 @@ nav_order: 3
 {% include shared_user/platform_overview/ontology_details/summary/summary_metadata_fair.md  %}
 
 ### Metrics
-This section describes the metrics that {{ page.portal }} computes for each semantic artefact (Figure 15). Metrics start to be computed when a semantic artefact is uploaded and they are part of the [EcoPortal Metadata Schema]({{ site.baseurl }}{% link docs/user-guide/documentation/ecoportal/metadata_schema.md %}). By clicking on the window icon next to “Classes”, “Individuals” and “Properties”, users can access the graph showing the evolution of the number of classes/individuals/properties of the selected semantic artefact.
+This section describes the metrics that {{ page.portal }} computes for each semantic artefact (Figure 15). Metrics start to be computed when a semantic artefact is uploaded and they are part of the [EcoPortal Metadata Schema]({% link docs/user-guide/documentation/ecoportal/metadata_schema.md %}). By clicking on the window icon next to “Classes”, “Individuals” and “Properties”, users can access the graph showing the evolution of the number of classes/individuals/properties of the selected semantic artefact.
 
 ![Metrics area of the summary page of a semantic artefact]({{site.figures_link}}/{{page.portal}}/Figure15.png)
 {: .text-center }
