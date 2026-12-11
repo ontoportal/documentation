@@ -16,10 +16,14 @@ See <a href="{{site.baseurl}}/administration-guide/ontologies/troubleshooting_su
 
 ### How do I add or change slices in OntoPortal?
 
+{: .note }
+> The web interface of the container installation (`ontoportal_web_ui`) has Groups and Categories tabs in the Administration Console, a "Synchronize groups with slices" button in the Groups tab, and a Groups field in the ontology form.
+
+
 A slice presents a view of OntoPortal that only contains
 ontologies tagged with that slice.
 
-There is no user interface to perform this task.
+The Virtual Appliance web interface has no form for this task.
 Slices can be added using a console
 after logging into the Appliance as the `op-admin` user.
 
@@ -32,16 +36,16 @@ bin/ncbo_cron --console
 ont1 = LinkedData::Models::Ontology.find("ONT1").first
 ont2 = LinkedData::Models::Ontology.find("ONT2").first
 slice = LinkedData::Models::Slice.new
-slice.name = "My Slice",
-slice.description = "This is my custom slice",
-slice.acronym = "my_slice",
+slice.name = "My Slice"
+slice.description = "This is my custom slice"
+slice.acronym = "my_slice" # lowercase letters, "-" and "_" only
 slice.ontologies = [ont1, ont2]
 slice.save
 ```
 
 ### How do I add or change categories or groups for ontologies?
 
-There is no user interface to perform this task.
+The Virtual Appliance web interface has no form for this task.
 Categories and groups can be added using a console
 after logging into the Appliance as the `op-admin` user.
 
@@ -68,7 +72,14 @@ group.save
 
 ### How do I add an ontology to a group?
 
-There is no user interface to perform this task.
+The Virtual Appliance web interface has no form for this task.
+
+Use the ncbo_cron rake task:
+```
+cd /opt/ontoportal/ncbo_cron
+bundle exec rake group:add_ontology[MY_GRP,MY_ONTOLOGY_ACRONYM]
+```
+or the ncbo_cron console:
 
 ```
 po = LinkedData::Models::Ontology.find("PO").first
@@ -86,15 +97,19 @@ po.save
 
 You can delete an ontology on the Admin page (as the admin user).
 Click on the row (or rows) of the ontology you want to delete,
-select the Group Action "Delete ontology", and press the Execute button.
+choose "Delete" in "Apply to Selected Rows", and press the Go button.
 
 Deleting can also be done using a console
 after logging into the Appliance as the `op-admin` user.
 
-{: .note }
-> Verify these instructions.
+From the bash shell, with the `ncbo_ontology_delete` script:
 
-From the bash shell:
+```
+cd /opt/ontoportal/ncbo_cron
+bin/ncbo_ontology_delete -o MY_ONTOLOGY_ACRONYM
+```
+
+or in the console:
 
 ```
 cd /opt/ontoportal/ncbo_cron
@@ -104,13 +119,16 @@ ontology = LinkedData::Models::Ontology.find("MY_ONTOLOGY_ACRONYM").first
 ontology.delete
 ```
 
+{: .note }
+> Container installation: run these commands in the `ncbo_cron` container. See [Operating the Portal]({{site.baseurl}}/administration-guide/container/operations).
+
 # Working with caches
 
 ## HTTP caching
 
 ### Clear entire cache
 
-Go to the administrator page and click on the button Clear HTTP Cache.
+Go to the administrator page and click on the button Flush HTTP cache.
 
 OR
 

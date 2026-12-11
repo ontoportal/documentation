@@ -10,25 +10,25 @@ section.
 
 The most commonly used format for OWL submissions is RDF/XML.  
 Internally we use the OWL API for loading and parsing ontologies,
-and this tools supports many ontology serializations.
+and this tool supports many ontology serializations.
 
 ## About the OWL API
 
 The OWL API supports a variety of serializations—the complete list is available on their <a href="https://github.com/owlcs/owlapi/wiki">introductory documentation page</a>.
 
-Because Protègè also uses the OWL API, an excellent way to determine 
+Because Protégé also uses the OWL API, an excellent way to determine 
 whether an ontology can be parsed by the {{site.opva}} 
-is to open it in Protègè. 
-The Protègè application should be able to open the ontology without errors
+is to open it in Protégé. 
+The Protégé application should be able to open the ontology without errors
 if your ontology is valid.
 
-If an ontology can not be parsed in Protègè without errors, 
+If an ontology can not be parsed in Protégé without errors, 
 the {{site.opva}} will not successfully parse it.
 
 ## Why successful parsing may not be enough
 
 There are several conditions in which a successfully parsed ontology 
-may not display properly in BIoPortal. 
+may not display properly in OntoPortal. 
 
 The <a href="{{site.baseurl}}/administration-guide/ontologies/ontology_limitations">Ontology Limitations</a> section
 describes some limitations in what OntoPortal can effectively process.

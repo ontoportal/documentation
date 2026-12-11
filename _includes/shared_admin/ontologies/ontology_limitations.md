@@ -13,7 +13,7 @@ that otherwise can not be processed.
 
 We provide further information on troubleshooting submissions of large ontologies
 
-in the [Troubleshooting Submissions]({{site.baseurl}}/administration-guide/ontologies/troubleshooting_submissions/#troubleshooting-very-large-ontologies) page.
+in the [Troubleshooting Submissions]({{site.baseurl}}/administration-guide/ontologies/troubleshooting_submissions#troubleshooting-very-large-ontologies) page.
 
 
 ## Root classes and ontology shape
@@ -24,12 +24,12 @@ or has loops in its parent hierarchy—will not be displayable in the
 Ontology Classes tree.
 
 Likewise, an ontology that has a large number of classes
-and very few layers to its hierarchy is considered 'flat',
-and will not be displayed in the Ontology Classes tree.
+and very few layers to its hierarchy can be marked as 'flat' by an administrator;
+its classes are then listed without the Ontology Classes tree.
 
 ## SKOS format
 
 Ontologies in SKOS format must be formatted in a particular way
-to be displayed properly in BioPortal. 
-Please see the 
-<a href="https://www.bioontology.org/wiki/SKOSSupport">BioPortal SKOS Support page</a> for more details.
+to be displayed properly in OntoPortal.
+Please see the
+<a href="{{site.baseurl}}/user-guide/lifecycle/skos_support/OntoPortal">SKOS Support page</a> of the User Guide for more details.
