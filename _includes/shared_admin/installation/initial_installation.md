@@ -64,11 +64,8 @@ to get the VirtualBox to release the mouse so you can select other windows.
 ### VMWare deployment
 
 Virtual Operating System
-* Username: centos
-* Password: Ontoportal  
-
-{: .highlight }
-VAs before v4.0 used to run on CentOS operating system. For these uses: Username: centos and Password: Ontoportal  
+* From v4.0 (Ubuntu): username `ubuntu`. The default password is not documented yet.
+* Before v4.0 (CentOS): username `centos`, password `Ontoportal`.
 
 On the first boot, you will be able to change your virtual Operating System password.
 When you are prompted, first enter the default password above. 
@@ -97,8 +94,9 @@ Enabling the copy/paste functionality between your host and guest operating syst
 Make sure your SSH service runs on the Appliance startup by running this command in your Appliance:
 
 ```
-sudo systemctl enable sshd
+sudo systemctl enable ssh
 ```
+(`sudo systemctl enable sshd` for VAs before v4.0.)
 
 Get your guest VM IP address. Run this command in the guest VM terminal:
 
@@ -163,10 +161,11 @@ the Appliance Web UI can be accessed at `http://{ip_address_of_appliance}`.
 ### Accessing REST services
 
 REST services are available at the following location:
-* `http://{ip_address_of_appliance}:8443`
-* `http://{ip_address_of_appliance}:8443/documentation`
+* `https://{ip_address_of_appliance}:8443`
+* `https://{ip_address_of_appliance}:8443/documentation`
 
-or for VAs before v4.0 port is 8080
+From v4.0, the API is served over HTTPS with a self-signed certificate created on the first boot, so your browser will show a warning until you install your own certificate (see [TLS and HTTPS]({{site.baseurl}}/administration-guide/steps/tls_https/v41)).
+For VAs before v4.0, the API is at `http://{ip_address_of_appliance}:8080`.
 
 ### Accessing the operating system via ssh
 

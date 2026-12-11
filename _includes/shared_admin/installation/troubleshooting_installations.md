@@ -6,6 +6,8 @@ As with all the troubleshooting sections,
 this section will be enhanced based on experiences 
 with the deployed OntoPortal systems.
 
+For a container installation, see the Troubleshooting section of <a href="{{site.baseurl}}/administration-guide/container/installing#troubleshooting">Installing with Docker Compose</a>.
+
 For troubleshooting ontology submissions, see the <a href="{{site.baseurl}}/administration-guide/ontologies/troubleshooting_submissions">Troubleshooting Submissions</a> section.
 
 For troubleshooting system operations, see the <a href="{{site.baseurl}}/administration-guide/management/troubleshooting_operations">Troubleshooting Operations</a> section.

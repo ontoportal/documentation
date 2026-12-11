@@ -30,7 +30,7 @@ The reCAPTCHA type required for this configuration is V2 (challenge), with the "
 
 ![Recaptcha type]({{site.baseimgs}}/developers/recaptcha_type.png)
 
-Once you have the keys, go to the root of the `bioportal_web_ui` project and run the following command:
+Once you have the keys, go to the root of the web interface project (`ontoportal_web_ui`, formerly `bioportal_web_ui`) and edit the encrypted credentials of the environment you run. For example, for a development environment:
 
 ```bash
 RAILS_ENV="development" EDITOR="nano" bin/rails credentials:edit --environment development
@@ -44,7 +44,9 @@ it will open an editor (Linux nano in this case); add the following lines:
        secret_key:  <secret_key>
 ```
 
-Save the file and exit. Now you can restart the Rails server, and reCAPTCHA will be available in both the registration and feedback forms.
+Save the file and exit. Then set the `USE_RECAPTCHA` option to `true`: recent versions of the web interface only enable reCAPTCHA when it is set. In a container installation, it is in the `.env` file.
+
+Restart the web interface, and reCAPTCHA will be available in both the registration and feedback forms.
 
 ## OntoPortal Utilities
 
