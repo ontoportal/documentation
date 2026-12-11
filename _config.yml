@@ -190,6 +190,14 @@ compress_html:
 defaults:
   - 
     scope:
+      path: "docs/developer-guide/developer-information"
+      type: "pages"
+    values:
+      portal: "OntoPortal"
+      atom: "ontology"
+      atoms: "ontologies"
+  - 
+    scope:
       path: "docs/user-guide/documentation/ontoportal"
       type: "pages"
     values:

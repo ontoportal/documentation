@@ -121,10 +121,10 @@ $FAIRNESS_URL = "http://#{$HOSTNAME}:8081/fairness"
 # NCBO annotator URL and apikey
 $NCBO_ANNOTATOR_URL = "http://#{$HOSTNAME}:8081/ncbo_annotatorplus"
 $NCBO_ANNOTATORPLUS_ENABLED = true
-$NCBO_API_KEY = "4a5011ea-75fa-4be6-8e89-f45c8c84844e"
+$NCBO_API_KEY = "YOUR_NCBO_API_KEY"
 
 # Unique string representing the UI's id for use with the BioPortal Core
-$API_KEY = "72c72cba-ad45-4785-b94e-483fa55cdddb"
+$API_KEY = "YOUR_API_KEY"
 
 $NOT_DOWNLOADABLE = []
 

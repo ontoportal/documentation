@@ -39,7 +39,7 @@ Port forwarding will make them all accessible from the `localhost`
 
 
 ### Install the appliance on VirtualBox
-First get [the appliance ](/administration-guide/steps/initial_installation)  and run it on VirtualBox
+First get [the appliance]({{site.baseurl}}/administration-guide/steps/initial_installation)  and run it on VirtualBox
 
 ### Configure port forwarding
 Then on VirtualBox go to Settings > Network, and change the adapter to `NAT` and click on `Advanced` then `Port Forwarding`. 
@@ -153,10 +153,10 @@ begin
     config.email_sender           = "notifications@test.com" # Default sender for emails
     config.email_override         = "notifications@test.com" # all email gets sent here. Disable with email_override_disable.
     config.email_disable_override = true
-    config.smtp_host              = "smtp.lirmm.fr"
+    config.smtp_host              = "smtp.example.org"
     config.smtp_port              = 25
     config.smtp_auth_type         = :none # :none, :plain, :login, :cram_md5
-    config.smtp_domain            = "lirmm.fr"
+    config.smtp_domain            = "example.org"
     # Emails of the instance administrators to get mail notifications when new user or new ontology
     config.admin_emails           = []
 
@@ -173,17 +173,17 @@ begin
       "agroportal" => {
         "api" => "http://data.agroportal.lirmm.fr",
         "ui" => "http://agroportal.lirmm.fr",
-        "apikey" => "1cfae05f-9e67-486f-820b-b393dec5764b"
+        "apikey" => "YOUR_API_KEY"
       },
       "ncbo" => {
         "api" => "http://data.bioontology.org",
         "ui" => "http://bioportal.bioontology.org",
-        "apikey" => "4a5011ea-75fa-4be6-8e89-f45c8c84844e"
+        "apikey" => "YOUR_API_KEY"
       },
       "sifr" => {
         "api" => "http://data.bioportal.lirmm.fr",
         "ui" => "http://bioportal.lirmm.fr",
-        "apikey" => "1cfae05f-9e67-486f-820b-b393dec5764b"
+        "apikey" => "YOUR_API_KEY"
       }
     }
   end
