@@ -111,7 +111,7 @@ and so far simple applications are free.
 
 ### 6. ELK
 
-ELK Stash can be used to aggregate and parse logs from the API/UI/4store servers.
+The ELK stack (Elasticsearch, Logstash, Kibana) can be used to aggregate and parse logs from the API/UI/4store servers.
 BioPortal used this system extensively, and valued it highly
 for providing a real-time view of system performance.
 Unfortunately it requires thoughtful configuration

@@ -16,7 +16,7 @@ is available in the <a href="{{site.baseurl}}/administration-guide/management/re
 The 4store database is listening for SPARQL queries on port localhost:8081. 
 However, the Appliance has a local firewall in place which blocks port 8081, 
 and the default AWS security group that comes with the Appliance
-allows only http, https and SSH ports to pss through.
+allows only http, https and SSH ports to pass through.
 
 The simplest way to access the SPARQL endpoint would be through an SSH tunnel,
 or you could open ports to a specific host. 

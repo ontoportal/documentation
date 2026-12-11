@@ -49,7 +49,7 @@ You use Google Analytics to get your website's data.
       # path to the file that stores your Universal Analytics (UA) data (if exists)
       config.analytics_path_to_ua_data_file    = "data/op_ua_data.json"
       # path to the file that will store your entire Google Analytics Data
-      # it's a backup copy of your data in addtion to storing it in Redis
+      # it's a backup copy of your data in addition to storing it in Redis
       # this file will be auto-created if it doesn't exist already
       config.analytics_path_to_ga_data_file    = "data/op_ga_data.json"
     ```

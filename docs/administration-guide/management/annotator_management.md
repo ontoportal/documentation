@@ -1,7 +1,7 @@
 ---
 title: Annotator Management
 layout: default
-summary: Operations on the solr search index
+summary: Operations on the annotator and its mgrep dictionary
 status: Preliminary
 nav_order: 4
 parent: System Management

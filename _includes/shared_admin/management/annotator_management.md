@@ -1,6 +1,6 @@
 # Annotator Management
 
-Reference the <a href="{{site.baseurl}}/docs/devlopers-docs/global_architecture">Architecture</a> page 
+Reference the <a href="{{site.baseurl}}/developer-guide/global_architecture">Architecture</a> page 
 for a diagram of the OntoPortal system components.
 
 See major section below for AnnotatorPlus information.
@@ -21,7 +21,7 @@ look up the corresponding class information.
   * First the annotator cache is created in Redis (localhost:6379), 
   * Then the dictionary.txt file is created from the annotator cache
 * To annotate text, the Annotator ruby lib (https://github.com/ncbo/ncbo_annotator):
-  * The annotator calls mgrep on port 5555 
+  * The annotator calls mgrep on port 55555 
   * Mgrep retrieves the mgrep ID (first column) from /srv/ontoportal/data/mgrep/dictionary/dictionary.txt 
   * Redis use the mgrep ID to retrieve the class URI and other data (PREF or SYN, ontology URI)
 
@@ -78,8 +78,8 @@ Running the generate cache cron job will create new entries in Redis
 using the prefix defined in the config file with `annotator_redis_alt_prefix`
 
 The locations of the configuration files are:
-* /srv/ncbo/ncbo_cron/config/appliance.rb
-* /srv/ncbo/ontologies_api/current/config/environments/appliance.rb
+* /srv/ontoportal/ncbo_cron/config/config.rb
+* /srv/ontoportal/ontologies_api/current/config/environments/appliance.rb
 
 _please review/explain the following (is it code to put into one of the files above?)_
 
@@ -120,7 +120,7 @@ To check for it in Redis:
   3) "c1:term:-8823641121882305483"
 ```
 
-Restart mgrep with `sudo systemdctl restart mgrep` or do a `sudo oprestart` to restart the whole stack
+Restart mgrep with `sudo systemctl restart mgrep` or do a `sudo oprestart` to restart the whole stack
 
 The annotator should be updated!
 
@@ -189,7 +189,7 @@ which it should be since it is in the STY ontology):
 
 The AnnotatorPlus is an Agroportal/SIFR service deployed as a proxy 
 on the OntoPortal system in order to serve AnnotatorPlus annotations. 
-It runs as a servlet on Tomcat 7.
+It runs as a servlet on Tomcat 9.
 
 The core services are provided by http://services.data.bioportal.lirmmr.fr.
 
