@@ -27,18 +27,6 @@ Once you have converted UMLS to RDF, you will get Turtle (.ttl) files
 that can be uploaded using the BioPortal Web UI. 
 Please select UMLS as the format for these ontologies.
 
-```
-2 Install UMLS2RDF
-3 Configure UMLS2RDF
-4 Run UMLS2RDF
-5 Upload files to the NCBO Virtual Appliance
-6 Hardware Considerations
-7 Example Workflow
-7.1 Install UMLS using mmsys
-7.2 Load subset in MySQL
-7.3 Generate RDF from MySQL
-```
-
 
 ### Install UMLS MySQL
 
@@ -55,10 +43,11 @@ First clone the github project:
 git clone https://github.com/ncbo/umls2rdf/
 ```
 
-Install the MySQL Python driver. We recommend to use pip for this:
+Install the Python dependencies (the MySQL driver `pymysql` and `umls_downloader`):
 
 ```
-pip install MySQL-python
+cd umls2rdf
+pip install -r requirements.txt
 ```
 
 ### Configure umls2rdf
@@ -66,7 +55,7 @@ pip install MySQL-python
 umls2rdf has two configuration files:
 
 * `conf.py` where the database configuration (host,name,user and password) needs to be specified. Also the output folder.
-* `umls.conf` where one can specified the UMLS ontologies to be extracted. This is a comma-separated file with the following 3 fields:
+* `umls.conf` (start from `umls_sample.conf`) where one can specify the UMLS ontologies to be extracted. This is a comma-separated file with the following 3 fields:
   * A prefix code for the ontology as defined in UMLS. 
     * For most OntoPortal ontologies, the acronym of the ontology in UMLS matches the acronym in the repository, so that one code is sufficient.
     * If the UMLS acronym for the ontology is different than the acronym in the repository (in case of an acronym conflict, for example), the UMLS acronym is followed by a semicolon (;) and the repository acronym.
@@ -144,7 +133,7 @@ but we will just use it to populate a SQL database
 ### Load subset in MySQL
 
 * Go to mysql
-  `>create database umls2015ab;``
+  `>create database umls2015ab;`
 * Configure database character encoding to UTF-8
   `>ALTER DATABASE umls2015ab CHARACTER SET utf8 COLLATE utf8_unicode_ci;`
 * Go to the 2015AB directory (where UMLS has been installed) in the META directory
@@ -175,5 +164,5 @@ UMLS_BASE_URI = "http://purl.bioontology.org/ontology/"
 * Define the ontology you want to generate in umls.conf
   * Example for LNC-RU-RU: "LNC-RU-RU,LNC-RU-RU.ttl,load_on_codes"
   * If you want to get the name used for you ontology in the database you can get them by going to mySQL, select the umls database and get it from the following query: "select distinct SAB from MRCONSO;"
-* Run ``./umls2rdf.py`
+* Run `./umls2rdf.py`
 * Get the ttl files in the output directory

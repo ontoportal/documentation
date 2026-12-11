@@ -2,7 +2,7 @@
 
 You can add an ontology using the OntoPortal Admin User at `http://{ip_address_of_appliance}/ontologies/new`.
 The ncbo_cron project is configured to automatically process any new ontologies 
-every 5 minutes (see the <a href="{{site.baseurl}}/administration-guide/steps/initial_installation">documentation for enabling the scheduler</a>). 
+every 5 minutes (see the <a href="{{site.baseurl}}/administration-guide/management/ncbo_cron">ncbo_cron reference</a>). 
 
 The ontology processing includes:
 * Parsing any new, unparsed ontologies
@@ -13,17 +13,20 @@ The ontology processing includes:
 
 ## As an OntoPortal user with the UI
 
-A regular usar of OntoPortal can submit ontologies by going to the Browse page
-and clicking on the `Submit Ontology` button. 
+A regular user of OntoPortal can submit ontologies by going to the Browse page
+and clicking on the `Submit New Ontology` button. 
 
-The first metadata form asks about characterists of the ontology.
+The first metadata form asks about characteristics of the ontology.
 Once this form is complete, the user is prompted for information about 
 the first _submission_ (version) of the ontology.
 
 Detailed information for submitting ontologies can be found online
-in the documentation found at your appliance at 
-`https://{my_appliance_hostname}/documentation`,
+in the API documentation of your appliance, at
+`http://{your_appliance_ip_or_domain_name}:8080/documentation`,
 or in the <a href="https://www.bioontology.org/wiki/BioPortal_Help#Submitting_an_ontology">BioPortal documentation on submissions</a>.
+
+{: .note }
+> Container installation: the web interface (`ontoportal_web_ui`) uses a single "Submit new ontology" form in three steps (Details, General information, Dates and contacts). The ontology can be uploaded as a file, loaded from a URL, or submitted as metadata only.
 
 ## As an OntoPortal user with the API
 
@@ -31,8 +34,8 @@ Information on submitting ontologies via the API is provided at the <a href="htt
 
 ## Manually reparsing (as a developer) in the scripting environment
 
-The <a href=" https://github.com/ncbo/ncbo_cron/blob/master/bin/ncbo_ontology_process">ncbo_ontology_process</a> script 
-can be used to easily submit an ontology, if the dependencies associated with deploying the system are in place.
+The <a href="https://github.com/ncbo/ncbo_cron/blob/master/bin/ncbo_ontology_process">ncbo_ontology_process</a> script
+reprocesses the latest submission of one or more existing ontologies (`-o ACRONYM1,ACRONYM2`, or `-a` for all ontologies; `-t` to choose the processing tasks). To add a new ontology, use the web interface or the API.
 
 To manually reparse an ontology, you need to ssh into the system and run ncbo_ontology_process script after switching to ontoportal user:
 
@@ -43,6 +46,9 @@ cd /srv/ontoportal/ncbo_cron
 bin/ncbo_ontology_process -o ONTOLOGY_ACRONYM 
 
 ```
+
+{: .note }
+> Container installation: run these commands in the `ncbo_cron` container. See [Operating the Portal]({{site.baseurl}}/administration-guide/container/operations).
 
 ## How do I know if an ontology has parsed?
 
