@@ -1,12 +1,12 @@
 ### {{ page.atom }} search widget
 Developers can add a search box to their website that will allow users to search a specific {{ page.portal }} {{ page.atom }}. When the user selects the term of interest (with the help of the auto-complete feature), she/he can move directly to the {{ page.portal }} summary page of the corresponding concept.
 To add a search widget to a HTML page that allows users to search for a specific {{ page.atom }}: 
-download the quick_jump.js file, put it on your server, copy the code below and paste it to your HTML page:
+download the quick_jump.js file (`/javascripts/widgets/quick_jump.js` on the web interface of the portal), put it on your server, copy the code below and paste it to your HTML page:
 ```js
  <div id="bp_quick_jump"></div>
  <script type="text/javascript">
    var BP_ontology_id = "ACRONYM";
- </div>
+ </script>
  <script src="quick_jump.js" type="text/javascript" charset="utf-8"></script>
 ```
 
@@ -18,7 +18,7 @@ Update the copied code by changing the path to the quick_jump.js file that has t
 ```js
 <script type="text/javascript">
  var BP_ontology_id = "ACRONYM";
- </div>
+ </script>
 <script src="quick_jump.js" type="text/javascript" charset="utf-8"></script>
 ```
 to limit the term search to a particular branch of a {{ page.atom }}, include the following JavaScript in your page (remember to replace the conceptid with the ID for the term that you want to use as the root of your branch): var BP_search_branch = "{class_id}";

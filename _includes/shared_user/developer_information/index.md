@@ -1,4 +1,4 @@
-All the content that the {{ page.portal }} uses (and more!) is available via REST services by means users can:
+All the content that an {{ page.portal }} portal uses (and more!) is available through its REST API. Users can:
 - access all {{ page.portal }} {{ page.atoms }}, their different versions, and metadata for those versions;
 - access information about any {{ page.atom }} concept in {{ page.portal }} (with definitions, synonyms, and other properties);
 - search across all {{ page.atoms }} in {{ page.portal }};

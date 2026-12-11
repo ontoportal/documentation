@@ -18,13 +18,13 @@ In order to expect anything to work one needs to have the infrastructure running
 
 Tests for a project are often run as rake tasks:
 ```
-		bundler exex rake test
+		bundle exec rake test
 ```
 The ncbo project has a bunch of other useful rake tasks that we will find documentation for later.
 
 The ontologies rest services are run via rackup from the ontologies_api project:
 ```
-		bundler exec rackup
+		bundle exec rackup
 ```
 The difference betweeen rackup and rake is that rackup is optimized for web services.  Each service is implemented as a      `call` interface call where call takes one argument. I am not yet sure where rackup is configured.
 
@@ -47,7 +47,7 @@ which is sufficient to run to run all the ReST services of BioPortal.
 Now on the command line you should be able to run commands such as
 ```
 		bundle install
-		bundler exec rake
+		bundle exec rake
 ```
 to run the tests.
 

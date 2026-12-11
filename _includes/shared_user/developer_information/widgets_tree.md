@@ -2,16 +2,16 @@
 Developers can put a widget on their website that displays the {{ page.atom }} tree, or a part of it, with the same result obtained in the "Visualize" tab in {{ page.portal }}.
 
 **Description**
-The {{ page.atom }} tree widget is an embeddable Flex application that allows users to interact with a tree to browse {{ page.atoms }}. The widget can be configured to display a list of all the EcoPortal {{ page.atoms }}, allowing users to select which one to view, or can be set to view a particular {{ page.atom }}. Moreover, there are several JavaScript helper functions for the widget, allowing it to be used as a fully functional component in other applications.
+The {{ page.atom }} tree widget is an embeddable jQuery plugin that allows users to interact with a tree to browse {{ page.atoms }}. The widget can be configured to display a list of all the {{ page.atoms }} of the portal, allowing users to select which one to view, or can be set to view a particular {{ page.atom }}. Moreover, there are several JavaScript helper functions for the widget, allowing it to be used as a fully functional component in other applications.
 
 **Location**
-To use the tree widget, you have to add the following files:
-- http://{{ page.portalURL }}/widgets/jquery.ncbo.tree.css
-- http://{{ page.portalURL }}/widgets/jquery.ncbo.tree-2.0.2.js
+To use the tree widget, you have to add the following files, served by the web interface of the portal (replace `https://portal.example.org` with its address):
+- https://portal.example.org/widgets/jquery.ncbo.tree.css
+- https://portal.example.org/widgets/jquery.ncbo.tree-2.0.2.js
 
 or the minified versions:
-- http://{{ page.portalURL }}/widgets/minified/jquery.ncbo.tree.min.css
-- http://{{ page.portalURL }}/widgets/minified/jquery.ncbo.tree-2.0.2.min.js
+- https://portal.example.org/widgets/minified/jquery.ncbo.tree.min.css
+- https://portal.example.org/widgets/minified/jquery.ncbo.tree-2.0.2.min.js
 
 **Setup**
 jQuery is required in order to use the tree widget. If jQuery is not still in your project, you have to include it as follows:
@@ -36,8 +36,8 @@ The div you created will contain a tree showing the roots of the ACRONYM {{ page
 - **width**: the width of the tree;
 - **startingClass**: to start with this class selected (and expanded to) in the tree;
 - **startingRoot**: to start with this class as the only root displayed in the tree. This allows you to display a sub-tree or branch of your choosing;
-- **ncboAPIURL**: to use a different NCBO REST instance (not normally used);
-- **ncboUIURL**: to use a different NCBO UI instance (not normally used).
+- **ncboAPIURL**: to use a different REST API (not normally used);
+- **ncboUIURL**: to use a different web interface (not normally used).
 
 **Callbacks and event triggers**
 Developers can interact programmatically with the tree by using JavaScript and jQuery. Callbacks can be passed when setting up the tree:
