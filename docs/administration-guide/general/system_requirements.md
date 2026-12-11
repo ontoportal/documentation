@@ -1,7 +1,7 @@
 ---
 title: System Requirements
 layout: default
-summary: Resources you need to run the Virtual Appliance
+summary: Resources you need to run OntoPortal, with containers or the Virtual Appliance
 status: Ready
 nav_order: 2
 parent: General Information
