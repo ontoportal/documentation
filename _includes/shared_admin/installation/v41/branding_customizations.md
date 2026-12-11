@@ -23,7 +23,7 @@ header (the logo, and the color), and perhaps the footer.
 It's only slightly more involved to add a favicon (for the browser bar),
 and a customized welcome and tagline on the home page.
 
-AgroPortal (https://agroportal.lirmm.fr) provides an example
+AgroPortal (https://agroportal.eu) provides an example
 where many elements adopt the parent color.
 (Note this screenshot reflects a pre-3.0-release interface technology.)
 

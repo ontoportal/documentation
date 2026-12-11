@@ -24,7 +24,7 @@ sudo certbot certonly --standalone -d test.ontoportal.org  -m your_email@example
 
 This will create `/etc/letsencrypt/live/<your_domain_name>` directory with certificates which we will use in apache and nginx configs.
 
-## Update nginx configuraion:
+## Update nginx configuration:
 1. Add the following to `/etc/nginx/sites-enabled/ontologies_api.conf` file
 
 ```
@@ -76,9 +76,9 @@ server {
  SSLCertificateChainFile "/etc/letsencrypt/live/test.ontoportal.org/chain.pem"
  ```
 
-## Open firewall port 8433 (for appliances < v3.2.0)
+## Open firewall port 8443 (for appliances < v3.2.0)
 1. Open port 8443 on host based firewall (iptables) 
-On appliance v3.0.5 and ealier edit `/etc/sysconfig/iptables` file and add `-A INPUT -p tcp --dport 8443 -j ACCEPT` after `A INPUT -p tcp -m state --state NEW -m tcp --dport 22 -j ACCEPT` but before `-A INPUT -j REJECT --reject-with icmp-host-prohibited` 
+On appliance v3.0.5 and earlier edit `/etc/sysconfig/iptables` file and add `-A INPUT -p tcp --dport 8443 -j ACCEPT` after `A INPUT -p tcp -m state --state NEW -m tcp --dport 22 -j ACCEPT` but before `-A INPUT -j REJECT --reject-with icmp-host-prohibited` 
 then restart iptables service: 
 `sudo systemctl restart iptables`
 
