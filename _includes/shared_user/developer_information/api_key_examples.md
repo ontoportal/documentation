@@ -1,49 +1,36 @@
-An API Key is required to access any API call. It can be provided in three ways:
-- Using the API key query string parameter
-```
-#python code example
+An API key is required for every API call. In the examples below, replace `https://data.example.org` with the address of the REST API of the portal, `ACRONYM` with the acronym of an {{ page.atom }}, and `YOUR_API_KEY` with your API key.
+
+It can be provided in three ways:
+
+- Using the `apikey` query string parameter:
+
+```python
 import requests
-# example query string parameter on ontology media type:
-# 'https://data.ecoportal.lifewatch.eu/{media types}/{acronym}?apikey=your api key'
-res = requests.get('https://data.ecoportal.lifewatch.eu/ontologies/LUPO?apikey=7404e1c1-XXXX-XXXX-XXXX-XXXXXXXXXXX')
-Ontology_name = res.json()["name"]
-Ontology_id = res.json()["@id"]
-print(Ontology_name, Ontology_id)
-```
-```
-result : LifeWatch ERIC Upper Ontology https://data.ecoportal.lifewatch.eu/ontologies/LUPO
+
+REST_URL = "https://data.example.org"
+API_KEY = "YOUR_API_KEY"
+
+res = requests.get(REST_URL + "/ontologies/ACRONYM", params={"apikey": API_KEY})
+resource = res.json()
+print(resource["name"], resource["@id"])
 ```
 
-- Providing an authorization header:
+- Providing an authorization header: `Authorization: apikey token=YOUR_API_KEY`
 
-Authorization: apikey token=your_apikey
-
-```
-#python code example
-import urllib.request, urllib.error, urllib.parse
+```python
 import json
+import urllib.request
 
-REST_URL = 'https://data.ecoportal.lifewatch.eu'
-API_KEY = "Your API Key"
+REST_URL = "https://data.example.org"
+API_KEY = "YOUR_API_KEY"
 
 def get_json(url):
-opener = urllib.request.build_opener()
-opener.addheaders = [('Authorization', 'apikey token=' + API_KEY)]
-return json.loads(opener.open(url).read())
+    opener = urllib.request.build_opener()
+    opener.addheaders = [("Authorization", "apikey token=" + API_KEY)]
+    return json.loads(opener.open(url).read())
 
-
-# https://data.ecoportal.lifewatch.eu/{media types}/{acronym}
-resource = get_json(REST_URL + "/ontologies/LUPO")
-
-# get a desired resource attribute like name and id
-name = resource['name']
-id = resource['@id']
-
-print(name, id)
+resource = get_json(REST_URL + "/ontologies/ACRONYM")
+print(resource["name"], resource["@id"])
 ```
 
-```
-result : LifeWatch ERIC Upper Ontology https://data.ecoportal.lifewatch.eu/ontologies/LUPO
-```
-
-- When using a web browser to explore the API, if you provide your API key once using method 1, it will be stored in a cookie for subsequent requests. You can override this by providing a different API key in a new call.
+- When using a web browser to explore the API, if you provide your API key once with the query string parameter, it is stored in a cookie for the following requests. You can override it by providing a different API key in a new call.

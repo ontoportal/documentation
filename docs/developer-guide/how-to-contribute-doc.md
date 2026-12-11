@@ -17,7 +17,7 @@ This page describes straightforwardly on how to edit and contribute to this docu
 ### Click on "edit this page"
 
 
-At the bottom of each page, you will find a link that will take you to the corresponding [markdown](https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) file
+At the bottom of each page, you will find a link that will take you to the corresponding [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) file
 
 ![image](https://user-images.githubusercontent.com/29259906/206400372-98e8eebd-6964-4f7a-be4e-6025feb64c5b.png)
 
