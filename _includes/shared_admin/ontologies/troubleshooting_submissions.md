@@ -24,7 +24,7 @@ and then speak to the other steps you may need to pursue.
 ### Ontology Administration
 
 The Ontology Administration tab of the Administration page of OntoPortal provides detailed information about the latest ontology submissions.
-Typically this tab is updated manually; to make sure it is current, 
+ncbo_cron regenerates this report every day at 1:30; to make sure it is current,
 click on the Refresh button near the top of the tab's content; the refresh may take some minutes.
 
 The default view of this tab shows only Problem Ontologies; click on View Ontologies: `All` button. 
@@ -69,11 +69,11 @@ You may wish to flush the other caches on that page as well, so that all the sys
 
 In addition to the log entries shown for the specific ontology,
 you may want to review the entire ontology processing context.
-Many general processing logs can be found in `/srv/ncbo/ncbo_cron/logs`.
+Many general processing logs can be found in the `logs` folder of ncbo_cron: `/srv/ontoportal/ncbo_cron/logs` (Virtual Appliance 3.x), `/var/log/ontoportal/ncbo_cron` (Virtual Appliance 4.x), or the `cron_logs` volume (container installation).
 
 In particular, the log from the overnight ontology processing
-(for ontologies that are checked for changes each night)
-can be found at `/srv/ncbo/ncbo_cron/logs/schedule_pull.log`, 
+(for ontologies that are checked for changes every day)
+can be found in `scheduler-pull.log` in the same folder,
 and similarly named archival logs. 
 
 These logs are helpful when you want to understand why an ontology
@@ -189,7 +189,7 @@ SELECT * WHERE {
 ##### Delete the orphan records
 
 ```
-curl -i -d 'update=DELETE+{+<http://data.bioontology.org/ontologies/GO/submissions/1558>+?p+?o+}+WHERE+{+<http://data.bioontology.org/ontologies/GO/submissions/1558>+?p+?o+}' 'http://ncboprod-4store1.stanford.edu:8080/update/'
+curl -i -d 'update=DELETE+{+<http://data.bioontology.org/ontologies/GO/submissions/1558>+?p+?o+}+WHERE+{+<http://data.bioontology.org/ontologies/GO/submissions/1558>+?p+?o+}' 'http://{triple_store_host}:8080/update/'
 ```
 
 #### Clear the GOO cache
