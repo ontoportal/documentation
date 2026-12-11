@@ -12,7 +12,13 @@ The EOSC-funded FAIR-IMPACT project later worked with several of these communiti
 
 ## Code Release Histories
 
-The {{site.opva}} code is based on the latest BioPortal code. To view current release notes for BioPortal, please refer to one of the following pages:
+Release notes of the OntoPortal code, used by the container installation:
+
+* [OntoPortal REST API release notes](https://github.com/ontoportal/ontologies_api/releases)
+* [OntoPortal web application release notes](https://github.com/ontoportal/ontoportal_web_ui/releases)
+* [ncbo_cron release notes](https://github.com/ontoportal/ncbo_cron/releases)
+
+The {{site.opva}} code distributed by Stanford is based on the latest BioPortal code. To view current release notes for BioPortal, please refer to one of the following pages:
 
 * [BioPortal REST API release notes](https://github.com/ncbo/ontologies_api/releases)
 * [BioPortal web application release notes](https://github.com/ncbo/bioportal_web_ui/releases)

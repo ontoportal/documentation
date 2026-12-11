@@ -1,8 +1,8 @@
 # Introduction
 
-The {{site.opva}} is build as a copy of the BioPortal ontology repository software 
+OntoPortal is an open-source ontology repository software, originating from BioPortal, 
 that you can run on your own system. 
-You can install it following the instructions in this documentation, 
+You can install it with containers or as a Virtual Appliance (see [Installation Methods]({{site.baseurl}}/administration-guide/general/installation_methods)), 
 and upload your own ontologies or other kind of semantic resources.
 
 You can visit the <a href="https://ontoportal.org/">OntoPortal web site</a>
@@ -21,7 +21,7 @@ and can be obtained by following the <a href="{{site.baseurl}}/administration-gu
 
 ### Code repositories
 
-The Appliance bundles the following OntoPortal Alliance code repositories, all maintained on <a href="https://github.com/ontoportal">GitHub</a>:
+OntoPortal is made of the following code repositories, maintained by the OntoPortal Alliance on <a href="https://github.com/ontoportal">GitHub</a>. The Virtual Appliance distributed by Stanford uses the corresponding forks of the [ncbo](https://github.com/ncbo) organisation (see <a href="{{site.baseurl}}/administration-guide/general/licensing">Licensing</a>).
 
 | Repository | Description | Technology |
 |---|---|---|
@@ -37,7 +37,9 @@ The Appliance bundles the following OntoPortal Alliance code repositories, all m
 
 ### Software components
 
-The image also bundles multiple third-party software described in the latest version release notes (see <a href="{{site.baseurl}}/administration-guide/general/history">History</a>)
+The container installation runs the API, the web interface and `ncbo_cron` with Virtuoso, Solr, Redis, mgrep, MySQL, memcached, nginx and the O'FAIRe service (see [Installing with Docker Compose]({{site.baseurl}}/administration-guide/container/installing)).
+
+The Virtual Appliance image bundles multiple third-party software described in the latest version release notes (see <a href="{{site.baseurl}}/administration-guide/general/history">History</a>)
 
 * RDF stores
   * 4store
