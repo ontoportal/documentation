@@ -1,23 +1,23 @@
-# Introduction
+# ncbo-cron Reference
 
 This is an advanced reference document on the ncbo-cron utility.
 
 # Debug Cron Job
 
 * The code is deployed to `/opt/ontoportal/ncbo_cron`.
-* There is a log for the scheduler under `logs/scheduler.log`.
+* There is a log for the scheduler under `/var/log/ontoportal/ncbo_cron/scheduler.log`.
   * Each ontology gets its own log under the ontology's repo folder,
-  * `/srv/ontoportal/data/repository/STY/1/STY_parsing.log`.
+  * `/srv/ontoportal/repository/STY/1/parsing.log`.
   * This file name is output to the `scheduler.log` file when parsing starts.
 * Useful log file greps:
 
 ```
 # get a list of new ontology submissions
-grep 'new submission' /opt/ontoportal/ncbo_cron/log/scheduler-pull.log
+grep 'new submission' /var/log/ontoportal/ncbo_cron/scheduler-pull.log
 # get a list of errors
-grep 'ERROR' /opt/ontoportal/ncbo_cron/log/scheduler-pull.log
+grep 'ERROR' /var/log/ontoportal/ncbo_cron/scheduler-pull.log
 # get a list of errors with 20 lines of traceback for each
-grep -A20 'ERROR' /opt/ontoportal/ncbo_cron/log/scheduler-pull.log
+grep -A20 'ERROR' /var/log/ontoportal/ncbo_cron/scheduler-pull.log
 ```
 
 # Check processing queue
@@ -40,12 +40,12 @@ redis-cli hgetall parseQueue
 The production scheduler start command is something like:
 
 ```
-bin/ncbo_cron -d -c "30 */4 * * *" -h "ncboprod-redis1" -l debug -f "00 17 *  * 4" -w "00 * * * *"
+bin/ncbo_cron -d -c "30 */4 * * *" -h "ncboprod-redis1" --log-level debug -f "00 17 *  * 4" -w "00 * * * *"
 ```
 
 This does the following operations:
 * Pull runs every 4 hours at 30 min.
-* Flush of the graphs runs every Friday at 5pm.
+* Flush of the graphs runs every Thursday at 5pm.
 * Warms up long-running queries every hour at 00 min.
 
 See below for additional ncbo-cron invocations.

@@ -39,8 +39,8 @@ ssh -L 8081:localhost:8081 centos@[REMOTE_ONTOPORTAL_IP_ADDRESS]
 ```
 
 Next you can open your machine's browser and check 
-the [4store sparql test page](http://localhost:8001/test/),
-or connect your favorite sparql client to http://localhost:8081:/sparql/
+the [4store sparql test page](http://localhost:8081/test/),
+or connect your favorite sparql client to http://localhost:8081/sparql/
 
 For more info on SSH tunneling please see [how-to-setup-ssh-tunneling](https://linuxize.com/post/how-to-setup-ssh-tunneling).
 

@@ -86,11 +86,11 @@ Check Notes section for additional tips on how to deal with problematic metadata
    
 **NOTES** 
 * It is better to start this in debug mode to easily kill it with `Ctrl-c`. 
-* Start this process in a `tmux` o `screen` session to return to it later.
+* Start this process in a `tmux` or `screen` session to return to it later.
 
 6. Test: go to `http://ncbostage-4store1:8083/status/` and make sure that has around 500K quads. It will grow overtime but not very quickly.
 
-## Syncronise your file repository from production file repo
+## Synchronise your file repository from production file repo
 
 * host: `staging`
 * User: `ncbo-deployer`
@@ -195,7 +195,7 @@ note: Parsing logs are located at  '/srv/ncbo/share/scratch/migrations/prd/ncbo_
 #### Start the rebuilt KB instead of the existing ontologies_api KB
 1. Make sure that 'ncbo_cron' process is stopped on ncbostage-parser1 server. 
 2. Stop staging `ontologies_api` triple store KB.
-    a. Exist 4store user and return to your own SSH user
+    a. Exit 4store user and return to your own SSH user
     b. Run `sudo service 4s-httpd-ontologies_api stop`
 3. Run sudo su - 4store
 4. Stop `4s-httpd rebuild_kb` that listening in `8083` (just SSH to your original tmux/screen session on ncbostage-4store and hit Ctrl-C to stop the running server)
@@ -210,7 +210,7 @@ note: Parsing logs are located at  '/srv/ncbo/share/scratch/migrations/prd/ncbo_
 
 #### QA UI using a browser
 1. Check the number of ontologies and number of classes: these numbers should be a close match between production and staging
-2. Browse 4 ontologies (representative of each format - OBO, OWL, UMLS). Suggested ontologies: SNOMEDCT, Disease Ontology, BRO, RADLEXand compare the class tree to what it is in production.
+2. Browse 4 ontologies (representative of each format - OBO, OWL, UMLS). Suggested ontologies: SNOMEDCT, Disease Ontology, BRO, RADLEX and compare the class tree to what it is in production.
 3. Browse to the mapping count pages and make sure they work.
 
 
@@ -259,7 +259,7 @@ At this point move the staging data back to production.
 
 run `bin/ncbo_ontology_metrics -a -l logs/UMLS_metrics.log` in a screen session 
 
-In some cases this script can fail calculating metrics for some ontologies so it is nessesary to verify that metrics is calculated for all ontologies.  re-run the script if there is a large number of ontologies with missing metrics status or manually update metrics for those ontologies.  Missing metrics for any of the ontologies in the "ready" status will cause recommender service to fail untill it is fixed.
+In some cases this script can fail calculating metrics for some ontologies so it is necessary to verify that metrics is calculated for all ontologies.  re-run the script if there is a large number of ontologies with missing metrics status or manually update metrics for those ontologies.  Missing metrics for any of the ontologies in the "ready" status will cause recommender service to fail until it is fixed.
 
 ## Re-Index all ontologies
 
@@ -310,8 +310,8 @@ replace `<local:Joseph\u0020Romano>`   with   `<foaf:Person>`
 
 ## Issues with Puppet
 
-Stop the puppet daemon so that it does not interfeire with the rebuild process.   (Puppet can start ncbo_cron process back up if it doesn't see it running.)
+Stop the puppet daemon so that it does not interfere with the rebuild process.   (Puppet can start ncbo_cron process back up if it doesn't see it running.)
 
 ## Issues with indexing
 
-Read logs and look for ERROR and take nessesary actions if nessesary.
+Read logs and look for ERROR and take necessary actions if necessary.

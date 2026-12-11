@@ -7,7 +7,7 @@ This is an advanced reference document on the ncbo-cron utility.
 * The code is deployed to /srv/ontoportal/ncbo_cron. 
 * There is a log for the scheduler under logs/scheduler.log. 
   * Each ontology gets its own log under the ontology’s repo folder,
-  * /srv/ontoportal/data/repository/STY/1/STY_parsing.log. 
+  * /srv/ontoportal/data/repository/STY/1/parsing.log. 
   * This file name is output to the scheduler.log file when parsing starts.
 * Useful log file greps:
 
@@ -43,7 +43,7 @@ bin/ncbo_cron -d -c "30 */4 * * *" -h "ncboprod-redis1" -l debug -f "00 17 *  * 
 
 This does the following operations:
 * Pull runs every 4 hours at 30 min.
-* Flush of the graphs runs every friday at 5pm.
+* Flush of the graphs runs every Thursday at 5pm.
 * warms up long running queries every hour at 00 min.
 
 See below for additional ncbo-cron invocations.
@@ -165,7 +165,7 @@ then use `screen -r` to reconnect to the same login session every time.
 
 ## The ncbo-cron scripts
 
-These scripts work on the most recent submission; not necessarily the latest 'ready' submisson.
+These scripts work on the most recent submission; not necessarily the latest 'ready' submission.
 
 
 ### Read-only scripts
