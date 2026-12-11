@@ -3,7 +3,7 @@ title: Deploying on Kubernetes
 layout: default
 summary: Running the OntoPortal containers on Kubernetes
 status: Ready
-nav_order: 5
+nav_order: 6
 parent: Container Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/container/kubernetes
