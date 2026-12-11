@@ -1,6 +1,9 @@
 # Upgrading
 
-`./ontoportal start` pulls the images of the tags set in `.env` before starting the containers. Upgrading is therefore a matter of choosing the tags and starting again.
+`./ontoportal start --no-provision` pulls the images of the tags set in `.env` before starting the containers. Upgrading is therefore a matter of choosing the tags and starting again.
+
+{: .warning }
+Always upgrade with `--no-provision`. Without it, `./ontoportal start` removes all containers and data volumes and provisions a new, empty portal.
 
 ## Pinned versions
 
@@ -10,13 +13,13 @@ When the images are pinned to a release (`API_TAG`, `NCBO_CRON_TAG`, `UI_TAG` in
 ./ontoportal start --no-provision
 ```
 
-`--no-provision` skips provisioning (default account and starter ontology), which is only meant for a new portal.
+`--no-provision` keeps the data and skips provisioning (default account and starter ontology), which is only meant for a new portal.
 
 Read the release notes before changing tags: some releases need a migration step on the data.
 
 ## `master` images
 
-`master` moves: each `./ontoportal start` gets the latest `master` images. To pull them without restarting, run `./ontoportal update` (or `./ontoportal update api`, `./ontoportal update ui` for one side only).
+`master` moves: each `./ontoportal start --no-provision` gets the latest `master` images. To pull them without restarting, run `./ontoportal update` (or `./ontoportal update api`, `./ontoportal update ui` for one side only).
 
 ## Updating `ontoportal_docker` itself
 

@@ -23,7 +23,10 @@ On the first run, the script copies `.env.sample` to `.env`, pulls the images, b
 
 Change the administrator password as soon as the portal is reachable by others.
 
-Use `./ontoportal start --no-provision` to start an empty portal instead.
+{: .warning }
+Run `./ontoportal start` without options **only for the first start**. Without `--no-provision`, it removes all containers **and data volumes** before provisioning, so every ontology, account and index is lost. From then on, always start the portal with `./ontoportal start --no-provision`.
+
+On a first start, `--no-provision` gives an empty portal, without the default account and the starter ontology.
 
 The portal is then available at:
 
@@ -34,7 +37,8 @@ The portal is then available at:
 
 | Command | Effect |
 |---|---|
-| `./ontoportal start [api\|ui]` | Start the whole portal, or only the API or the web interface |
+| `./ontoportal start --no-provision [api\|ui]` | Start the whole portal, or only the API or the web interface, keeping the data |
+| `./ontoportal start` | First start only: **removes all data**, then provisions a new portal |
 | `./ontoportal stop [api\|ui]` | Stop the containers |
 | `./ontoportal logs api\|ui` | Show the logs of the API or the web interface |
 | `./ontoportal update [api\|ui]` | Pull the latest images (see [Upgrading]({{site.baseurl}}/administration-guide/container/upgrading)) |
