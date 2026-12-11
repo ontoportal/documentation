@@ -13,5 +13,6 @@ The pages below describe Docker Compose, from a first local instance to a public
 2. [Configuration]({{site.baseurl}}/administration-guide/container/configuration): the `.env` file, image versions, reverse proxy, FAIRness scores.
 3. [TLS and HTTPS]({{site.baseurl}}/administration-guide/container/tls_https): serving the portal over HTTPS.
 4. [Upgrading]({{site.baseurl}}/administration-guide/container/upgrading): moving to newer images.
+5. [Operating the Portal]({{site.baseurl}}/administration-guide/container/operations): status, logs, `ncbo_cron` jobs, reindexing, backups.
 
 Once the portal runs, the [Managing Content]({{site.baseurl}}/administration-guide/ontologies/) section applies whatever the installation method.
