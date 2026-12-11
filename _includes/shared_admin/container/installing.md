@@ -41,6 +41,13 @@ The portal is then available at:
 | `./ontoportal clean [-f]` | Remove all containers **and data volumes** (local testing only) |
 | `./ontoportal help` | List the commands |
 
+## Troubleshooting
+
+- **Check that every container runs**: `docker compose ps`, from the `ontoportal_docker` directory. A container that keeps restarting usually shows the cause in its logs (`docker compose logs <service>`).
+- **Read the application logs**: `./ontoportal logs api` or `./ontoportal logs ui`.
+- **Port 80 or 9393 already in use**: change `NGINX_HTTP_PORT` or `NGINX_API_PORT` in `.env`, and update `UI_URL` and `API_URL` to match (see [Configuration]({{site.baseurl}}/administration-guide/container/configuration)).
+- **An ontology has no FAIRness score**: scores come from a cache; rebuild it as described in [Configuration]({{site.baseurl}}/administration-guide/container/configuration#fairness-scores).
+
 ## Next steps
 
 Set the portal name, URLs and image versions in [Configuration]({{site.baseurl}}/administration-guide/container/configuration), then [TLS and HTTPS]({{site.baseurl}}/administration-guide/container/tls_https) for a public portal.
