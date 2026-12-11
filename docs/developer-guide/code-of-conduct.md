@@ -1,7 +1,7 @@
 ---
-title: Code of Conduct
+title: Contributing and Code of Conduct
 layout: default
-summary: Contributing guidelines and code of conduct for OntoPortal
+summary: How to ask questions, report bugs, suggest features and contribute code to OntoPortal
 parent: Developer Guide
 permalink: /developer-guide/code-of-conduct
 nav_order: 11
@@ -10,85 +10,72 @@ nav_order: 11
 1. TOC
 {:toc}
 
-# Contributing to OntoPortal (and BioPortal)
+# Contributing to OntoPortal
 
-First off, thanks for taking the time to contribute! 👍
-
-The following is a set of guidelines for contributing to BioPortal/OntoPortal software, which is hosted in the [NCBO project](https://github.com/ncbo) on GitHub. These are mostly guidelines, not rules. Use your best judgment, and feel free to propose changes to this document in a pull request.
+Thanks for taking the time to contribute! OntoPortal is developed in the open by the OntoPortal Alliance, in the [ontoportal organisation](https://github.com/ontoportal) on GitHub. These are guidelines, not rules: use your best judgment, and feel free to propose changes to this page.
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by the [Terms of Service](https://bioportal.bioontology.org/terms). By participating, you are expected to uphold this code.
+Everyone taking part in OntoPortal (issues, pull requests, discussions, meetings) is expected to be respectful, welcoming and constructive. The [`ontologies_api`](https://github.com/ontoportal/ontologies_api/blob/master/CODE_OF_CONDUCT.md) repository applies the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/), version 2.1.
 
-## I don't want to read this whole thing, I just have a question!
+## I just have a question
 
-> **Note:** Please don't file an issue to ask a question. You'll get faster results by using the resources below.
+Please don't open an issue to ask a question.
 
-We have an official message board where the community chimes in with helpful advice if you have questions.
+- For a question about a given portal (an ontology, an account, a page that does not work), contact the support of that portal; the address is on the portal.
+- For a question about the OntoPortal software, write to <{{site.support_email}}>.
 
-* [BioPortal message board](https://mailman.stanford.edu/mailman/listinfo/bioontology-support) (includes OntoPortal and Virtual Appliance questions) — or you can just send email to [the moderated list](mailto:support@bioontology.org).
+## Before you start
 
-## What should I know before I get started?
+### Repositories
 
-### Don't try to install from GitHub source
+The main repositories are:
 
-We encourage anyone wanting to start developing with BioPortal/OntoPortal software to get a copy of the [Virtual Appliance](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance), then submit changes to our repositories based on changes to that code base. Read the Repositories section below for better understanding of our rationale, but basically, we have a lot of installation steps that are a bit one-off.
+| Repository | Content |
+|---|---|
+| [`ontoportal_web_ui`](https://github.com/ontoportal/ontoportal_web_ui) | The web interface |
+| [`ontologies_api`](https://github.com/ontoportal/ontologies_api) | The REST API |
+| [`ncbo_cron`](https://github.com/ontoportal/ncbo_cron) | Scheduled jobs: ontology processing, indexing, metrics |
+| [`ontologies_linked_data`](https://github.com/ontoportal/ontologies_linked_data), [`goo`](https://github.com/ontoportal/goo) | The data model and the triple store layer |
+| [`ncbo_annotator`](https://github.com/ontoportal/ncbo_annotator), [`ncbo_ontology_recommender`](https://github.com/ontoportal/ncbo_ontology_recommender) | The Annotator and the Recommender |
+| [`documentation`](https://github.com/ontoportal/documentation) | This documentation |
 
-### BioPortal/OntoPortal repositories
+See the [OntoPortal architecture]({{site.baseurl}}/developer-guide/global_architecture) for how they fit together.
 
-The GitHub ncbo project contains many repositories that are not critical to BioPortal operations. Conversely, there are one or two critical repositories that you do not have access to.
+### Development environment
 
-You do have to install several different code bases (repositories) as well as some back-end services. Please contact us for more information via the support list.
+To work on the code, set up a [development environment]({{site.baseurl}}/developer-guide/development-environment): the [frontend]({{site.baseurl}}/developer-guide/development-environment/frontend_environment) for the web interface, the [backend]({{site.baseurl}}/developer-guide/development-environment/backend_environment) for the API and the jobs. To run a complete portal, use the [Docker Compose installation]({{site.baseurl}}/administration-guide/container/installing).
 
-## How Can I Contribute?
+## How can I contribute?
 
-### Reporting Bugs
+### Reporting bugs
 
-Before creating bug reports, you can check our [issue board](https://app.zenhub.com/workspaces/bioportal-5cd9eda6c115951dc85934af) as you might find out that you don't need to create one. When you are creating a bug report, please include as many details as possible. You can submit it via the support list, or via a ticket in the appropriate ncbo repository, or via the bioportal-project repository.
+Bugs are tracked as GitHub issues, in the repository concerned. Before opening one, search the open and closed issues of that repository: if the problem is already reported and the issue is still open, add a comment to it. If you find a closed issue that looks like your problem, open a new one and link the old one.
 
-> **Note:** If you find a **Closed** issue that seems like it is the same thing that you're experiencing, open a new issue and include a link to the original issue in the body of your new one.
+A good bug report has:
 
-#### Before Submitting A Bug Report
+- **a clear and descriptive title**;
+- **the exact steps to reproduce the problem**, with links to the portal pages or the ontology concerned, and copy-pasteable snippets;
+- **what you observed**, and **what you expected instead**;
+- **when it happened**, so that the logs can be checked;
+- **the portal and its version**, or for your own installation, how it is installed (containers or Virtual Appliance, version);
+- **your browser and its version**, for a problem in the web interface.
 
-* Perform a cursory search of the [issue repository](https://app.zenhub.com/workspaces/bioportal-5cd9eda6c115951dc85934af) and/or the [support archive](http://ncbo-support.2288202.n4.nabble.com/) to see if the problem has already been reported. If it has **and the issue is still open**, add a comment to the existing issue instead of opening a new one.
+### Suggesting enhancements
 
-#### How Do I Submit A (Good) Bug Report?
+Enhancements are also tracked as GitHub issues, in the repository concerned. Describe:
 
-Bugs are tracked as [GitHub issues](https://guides.github.com/features/issues/). If you've determined which repository your bug is related to, create an issue on that repository and provide the following information:
+- the enhancement, step by step;
+- the current behaviour, and the behaviour you would like instead, with screenshots if they help;
+- why it would be useful to most OntoPortal users.
 
-* **Use a clear and descriptive title** for the issue to identify the problem.
-* **If you can describe exactly what time the issue occurred**, we can more confidently review our logs to look for reports related to your issue.
-* **Describe the exact steps which reproduce the problem** in as many details as possible.
-* **Provide specific examples to demonstrate the steps**. Include links to your ontology, the BioPortal page(s) you were visiting, and/or copy/pasteable snippets using [Markdown code blocks](https://help.github.com/articles/markdown-basics/#multiple-lines).
-* **Describe the behavior you observed** and point out what exactly is the problem with that behavior.
-* **Explain which behavior you expected to see instead and why.**
-* **What's the name and version of the browser you're using?**
-* **Are you running BioPortal in a virtual machine?** If so, which VM software and which operating systems and versions are used for the host and the guest?
+### Pull requests
 
-### Requesting Features / Suggesting Enhancements
+1. For a significant change, open an issue first to discuss it.
+2. Test your code before submitting the pull request, and follow the existing style.
+3. Include the matching documentation pages, in every guide concerned (User, Administration, Developer), as agreed at the OntoPortal Workshop 2026.
+4. Check that the automated checks of the pull request pass.
 
-For simple requests/suggestions, an email to our support list is the simplest route. We will attempt to respond to your email and document your suggestion.
+Reviewers may ask for changes, tests or design work before the pull request is accepted.
 
-If you want to document a request in more detail, you may use our ticket system as described above for reporting bugs.
-
-#### How Do I Submit A (Good) Enhancement Suggestion?
-
-Enhancement suggestions are tracked as [GitHub issues](https://guides.github.com/features/issues/). Create an issue on the appropriate repository and provide the following information:
-
-* **Use a clear and descriptive title** for the issue to identify the suggestion.
-* **Provide a step-by-step description of the suggested enhancement** in as many details as possible.
-* **Describe the current behavior** and **explain which behavior you expected to see instead** and why.
-* **Include screenshots and animated GIFs** which help you demonstrate the steps or point out the part of OntoPortal the suggestion is related to.
-* **Explain why this enhancement would be useful** to most OntoPortal users.
-* **Specify which version of OntoPortal you're using.**
-
-### Pull Requests
-
-Please follow these steps to have your contribution considered by the maintainers:
-
-1. Test your code before submitting a pull request.
-2. [Optional] Contact us to discuss your pull request, to be sure we will be able to use it.
-3. Follow the existing style in the software you are modifying.
-4. After you submit your pull request, verify that all [status checks](https://help.github.com/articles/about-status-checks/) are passing.
-
-While the prerequisites above must be satisfied prior to having your pull request reviewed, the reviewer(s) may ask you to complete additional design work, tests, or other changes before your pull request can be ultimately accepted.
+To contribute to this documentation, see [How to contribute to the doc]({{site.baseurl}}/developer-guide/how-to-contribute-doc).
