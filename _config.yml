@@ -55,6 +55,7 @@ exclude:
    - "*.gemspec"
    - "*.gem"
    - LICENSE.txt
+   - CONTRIBUTING.md
    - package.json
    - package-lock.json
    - Rakefile
