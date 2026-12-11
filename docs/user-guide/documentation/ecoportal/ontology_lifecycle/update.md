@@ -4,7 +4,7 @@ title: Update
 summary: How to update a submitted semantic artefact
 layout: default
 parent: Semantic artefacts lifecycle @EcoPortal
-grand_parent: Users Guide
+grand_parent: User Guide
 permalink: /user-guide/lifecycle/update/EcoPortal
 nav_order: 4
 ---
