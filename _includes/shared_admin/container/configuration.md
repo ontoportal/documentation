@@ -17,9 +17,9 @@ The API, `ncbo_cron` and web interface images run the `master` tag by default. F
 
 ```bash
 IMAGE_REPOSITORY=agroportal
-API_TAG=v3.5
-NCBO_CRON_TAG=v3.5
-UI_TAG=v3.5.1
+API_TAG=v3.6.1
+NCBO_CRON_TAG=v3.6.1
+UI_TAG=v3.6.2
 ```
 
 ## Reverse proxy

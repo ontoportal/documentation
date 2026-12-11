@@ -1,4 +1,4 @@
-# Intitial Installation
+# Initial Installation
 
 You can supply the hostname (machine name) for the virtual machine 
 during the deployment process. 
@@ -68,7 +68,7 @@ Virtual Operating System
 * Password: Ontoportal  
 
 {: .highlight }
-VAs before v4.0 used to run on Centos oeprating system. For these uses: Username: centos and Password: Ontoportal  
+VAs before v4.0 used to run on CentOS operating system. For these uses: Username: centos and Password: Ontoportal  
 
 On the first boot, you will be able to change your virtual Operating System password.
 When you are prompted, first enter the default password above. 
@@ -170,7 +170,7 @@ or for VAs before v4.0 port is 8080
 
 ### Accessing the operating system via ssh
 
-For the AMS AWI installation, you can  SSH to the machine 
+For the AWS AMI installation, you can SSH to the machine 
 using the username 'ubuntu' (or 'centos' for VAs before v4.0) and your Amazon private key.
 
 ## Next step

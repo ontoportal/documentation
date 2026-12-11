@@ -24,7 +24,7 @@ located in the distribution at
 * For NCBO_CRON:
 `/srv/ontoportal/virtual_appliance/appliance_config/ncbo-cron/config/config.rb`
 
-Please note that both of those files import the `site_config.rb` file but would overwrite those settings if you set them in applicaiton specific configuration file. 
+Please note that both of those files import the `site_config.rb` file but would overwrite those settings if you set them in application specific configuration file. 
 
 ## Deploying the UI and API code
 
