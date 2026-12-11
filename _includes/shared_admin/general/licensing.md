@@ -7,13 +7,16 @@ is provided as open source content under a 2-clause BSD license.
 
 The Appliance bundles the multiple code repositories, all maintained on <a href="https://github.com/ontoportal">GitHub</a>. For technical coherence, the forks corresponding to BioPortal system (https://github.com/ncbo) are usually taken to package the {{site.opva}} and it is up to you to update the code to the upstream repositories or other branches. 
 
-You are welcome to examine and reuse these repositories, and can submit pull requests against them (see <a href="{{site.baseurl}}/developer-guide/code-of-conduct">Code of Conduct</a>).
+You are welcome to examine and reuse these repositories, and can submit pull requests against them (see <a href="{{site.baseurl}}/developer-guide/code-of-conduct">Contributing and Code of Conduct</a>).
 
 Software from other organizations is released using the license that applies to that software. For example, for the AllegroGraph graph database, see [AllegroGraph web site](https://allegrograph.com).
 
 The *packaging* we use to create the Virtual Appliance is not open source,
 and to use this packaged appliance you must obtain a license. 
 (Members of the OntoPortal Alliance have access to and maintain the packaging software.)
+
+{: .note }
+> The license applies to the Virtual Appliance packaging only. A container installation runs the open source code and needs no license certificate: the web interface shows license notices only in its `appliance` environment.
 
 ## {{site.opva}} License Terms
 
@@ -26,7 +29,7 @@ Companies who wish to deploy the Virtual Appliance,
 and individuals working on commercial products, 
 are asked to contact us to discuss the licensing terms.
 You can do so either by emailing our (public) 
-<a href="mailto:{{email-support}}">email support list</a>,
+<a href="mailto:{{site.support_email}}">email support list</a>,
 or by registering your appliance (after you install it) at our 
 [OntoPortal License Server](https://license.ontoportal.org). 
 Your registration request will be visible 

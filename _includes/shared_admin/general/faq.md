@@ -2,7 +2,7 @@
 
 ## General
 
-### Under what license is the OntoPortal Virtual Appliance and code is released?
+### Under what license are the OntoPortal Virtual Appliance and code released?
 
 See [Licensing]({{site.baseurl}}/administration-guide/general/licensing)
 
@@ -14,6 +14,18 @@ you can not usefully install those services in a stand-alone way
 without also installing the core OntoPortal software and ontologies.
 
 ## Installation
+
+### Which installation method should I use?
+
+See [Installation Methods]({{site.baseurl}}/administration-guide/general/installation_methods)
+
+### How do I check the status and logs of a container installation?
+
+See [Operating the Portal]({{site.baseurl}}/administration-guide/container/operations)
+
+### How do I upgrade a container installation?
+
+See [Upgrading]({{site.baseurl}}/administration-guide/container/upgrading)
 
 ### How do I access the Virtual Appliance I've just started?
 
@@ -89,7 +101,7 @@ See [Import the Appliance into your Virtual Machine]({{site.baseurl}}/administra
 ### How can I use the Appliance on Amazon EC2?
 
 See [Amazon AWS AMI]({{site.baseurl}}/administration-guide/steps/getting_started#amazon-aws-ami) and 
-[AWS AMI deployent]({{site.baseurl}}/administration-guide/steps/initial_installation#aws-ami-deployment).
+[AWS AMI deployment]({{site.baseurl}}/administration-guide/steps/initial_installation#aws-ami-deployment).
 
 ### What is the admin password for the AWS Appliance?
 
