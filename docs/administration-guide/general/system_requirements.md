@@ -8,6 +8,7 @@ parent: General Information
 grand_parent: Administration Guide
 permalink: /administration-guide/general/system_requirements
 version: "v32"
+audience: [sysadmin, deployer]
 ---
 
 {% include admin_nav.html %}

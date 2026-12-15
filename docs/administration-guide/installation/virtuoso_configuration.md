@@ -8,6 +8,7 @@ grand_parent: Administration Guide
 nav_order: 13
 permalink: /administration-guide/steps/virtuoso_configuration
 version: "v32"
+audience: [sysadmin, deployer]
 ---
 
 {% include admin_nav.html %}

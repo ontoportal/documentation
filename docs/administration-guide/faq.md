@@ -7,6 +7,7 @@ nav_order: 7
 parent: Administration Guide
 permalink: /administration-guide/faq
 version: "v32"
+audience: [sysadmin, content-admin, deployer]
 ---
 
 {% include admin_nav.html %}

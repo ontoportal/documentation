@@ -5,6 +5,8 @@ summary: How to ask questions, report bugs, suggest features and contribute code
 parent: Developer Guide
 permalink: /developer-guide/code-of-conduct
 nav_order: 11
+nav_always: true
+audience: []
 ---
 
 1. TOC

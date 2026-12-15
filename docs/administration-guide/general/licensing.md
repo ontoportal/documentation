@@ -8,6 +8,7 @@ parent: General Information
 grand_parent: Administration Guide
 permalink: /administration-guide/general/licensing
 version: "v32"
+audience: [sysadmin, deployer]
 ---
 
 {% include admin_nav.html %}
