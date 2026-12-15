@@ -1,0 +1,21 @@
+{%- comment -%}
+  OntoPortal: URL of a User Guide figure for the current portal.
+  Include as: {% include figure_url.html file="Figure43.png" %}
+  Uses assets/images/ontoportal/figures/<page.portal>/<file> when it exists,
+  otherwise the OntoPortal figure, otherwise the EcoPortal figure.
+{%- endcomment -%}
+{%- assign figure_dir = "/assets/images/ontoportal/figures/" -%}
+{%- assign figure_portals = page.portal | default: "OntoPortal" | append: ",OntoPortal,EcoPortal" | split: "," -%}
+{%- assign figure_path = "" -%}
+{%- for figure_portal in figure_portals -%}
+  {%- assign figure_try = figure_dir | append: figure_portal | append: "/" | append: include.file -%}
+  {%- assign figure_found = site.static_files | where: "path", figure_try | first -%}
+  {%- if figure_found -%}
+    {%- assign figure_path = figure_try -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if figure_path == "" -%}
+  {%- assign figure_path = figure_dir | append: page.portal | append: "/" | append: include.file -%}
+{%- endif -%}
+{{- figure_path | relative_url -}}

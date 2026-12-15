@@ -11,7 +11,7 @@ __b__.  the menu
 
 __c.__  the working space that changes based on the tabs selected
 
-![VocBench UI]({{site.figures_link}}/{{page.portal}}/Figure10.png)
+![VocBench UI]({% include figure_url.html file="Figure10.png" %})
 {: .text-center }
 
 _Figure 10: VocBench UI_
@@ -20,7 +20,7 @@ _Figure 10: VocBench UI_
 In the [Global Data Management](https://vocbench.uniroma2.it/doc/user/global_data_management.jsf) (Figure 10.a) users, depending on their role (for more information please read [this](https://vocbench.uniroma2.it/doc/user/roles_adm.jsf)), can access to different functionalities (Figure 11):
 
 
-![Global Data Management menu]({{site.figures_link}}/{{page.portal}}/Figure11.png)
+![Global Data Management menu]({% include figure_url.html file="Figure11.png" %})
 {: .text-center }
 
 _Figure 11: Global Data Management menu_

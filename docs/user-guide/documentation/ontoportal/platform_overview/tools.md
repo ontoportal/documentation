@@ -36,7 +36,7 @@ available. You can either select the file or drag and drop it into the box.
 Mappings can be searched by selecting the semantic artefact from the drop-down menu. The results table will show all the semantic artefacts to which the selected resource is mapped with and the number of existing mappings (minimum one) (Figure 23). Select a semantic artefact from this table to browse the mappings between the two semantic artefacts.
 
 To access mappings programmatically please see our Mappings REST API documentation.
-![Mappings Page]({{site.figures_link}}/{{page.portal}}/mappings.png)
+![Mappings Page]({% include figure_url.html file="mappings.png" %})
 
 {% include shared_user/platform_overview/tools/mapping/sources.md  %}
 

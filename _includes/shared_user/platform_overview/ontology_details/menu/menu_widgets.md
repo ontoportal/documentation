@@ -7,7 +7,7 @@ The types of widgets available in {{ page.portal }} are:
 - **Visualization**: display a visualisation for a given class/concept in the selected {{ page.atom }};
 - **Tree Widget**: display a tree for classes in the selected {{ page.atom }} with a search field.
 
-![View widgets of a specific {{ page.atom }}]({{site.figures_link}}/{{page.portal}}/menu_widgets.png)
+![View widgets of a specific {{ page.atom }}]({% include figure_url.html file="menu_widgets.png" %})
 {: .text-center }
 
 _Figure 26: View widgets of a specific {{ page.atom }}_
