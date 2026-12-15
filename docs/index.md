@@ -3,6 +3,7 @@ layout: default
 title: Home
 nav_order: 1
 nav_icon: home
+nav_always: true
 summary: "This OntoPortal documentation home page hosts all the separate OntoPortal topics and is hosted on GitHub Pages."
 permalink: /
 ---
@@ -24,6 +25,12 @@ This documentation is structured into three complementary guides, each targeting
 - 💻 **[Developer Guide]({{site.baseurl}}/developer-guide)** — for **developers** who integrate OntoPortal into their applications (APIs, widgets) or contribute to the software and this documentation.
 
 > 💡 The **User Guide** may be customized for a specific OntoPortal instance (e.g., AgroPortal, EcoPortal, EarthPortal). Select your portal at the top of the User Guide; if your portal does not provide a customized version, refer to the **default OntoPortal** User Guide.
+
+### Find the documentation for your profile
+
+Choose your profile to see its pages. **Show only my pages** keeps only these pages in the menu; the button at the top of the menu shows all pages again.
+
+{% include audience_cards.html %}
 
 ### License
 

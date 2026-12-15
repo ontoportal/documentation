@@ -1,0 +1,42 @@
+/* OntoPortal: menu open/close animation. Plain CSS (not Sass) so that newer
+   CSS features pass through the GitHub Pages build. Browsers without these
+   features open and close the menu at once, as before. */
+
+.nav-animate .site-nav .nav-list-expander svg {
+  transition: transform 0.2s ease;
+}
+
+@supports (transition-behavior: allow-discrete) {
+  :root {
+    interpolate-size: allow-keywords; /* height: auto can be animated where supported */
+  }
+
+  .nav-animate .site-nav .nav-list-item > .nav-list {
+    overflow: clip;
+    transition:
+      opacity 0.2s ease,
+      height 0.2s ease,
+      display 0.2s allow-discrete;
+    opacity: 0;
+    height: 0;
+  }
+
+  .nav-animate .site-nav .nav-list-item.active > .nav-list {
+    opacity: 1;
+    height: auto;
+  }
+
+  @starting-style {
+    .nav-animate .site-nav .nav-list-item.active > .nav-list {
+      opacity: 0;
+      height: 0;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-animate .site-nav .nav-list-expander svg,
+  .nav-animate .site-nav .nav-list-item > .nav-list {
+    transition: none;
+  }
+}
