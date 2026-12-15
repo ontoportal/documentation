@@ -16,7 +16,7 @@ layout: table_wrappers
   {% elsif site.nav_enabled != false and layout.nav_enabled == nil and page.nav_enabled == nil %}
     {% include components/sidebar.html %}
   {% endif %}
-  <div class="main" id="top">
+  <div class="main{% if page.wide %} main-wide{% endif %}" id="top">
     {% include components/header.html %}
     <div class="main-content-wrap">
       {% include components/breadcrumbs.html %}
