@@ -9,6 +9,6 @@ There are separate sections for specialized cases like <a href="handling_umls">h
 
 We describe how to <a href="managing_ontologies">manage ontologies</a> for the user(s) of your repository.
 
-OntoPortal uses OWLAPI and can ingest <a href="parseable_ontologies">most ontologies that OWLAPI can parse</a>.
+OntoPortal uses OWLAPI and can ingest <a href="{{site.baseurl}}/user-guide/lifecycle/prepare/OntoPortal">most ontologies that OWLAPI can parse</a>.
 However, there are some additional constraints, and we address those in our sections 
-on <a href="ontology_limitations">limitations</a> and <a href="troubleshooting_submissions">troubleshooting submissions</a>.
+on <a href="{{site.baseurl}}/user-guide/lifecycle/prepare/OntoPortal#limits">limitations</a> and <a href="troubleshooting_submissions">troubleshooting submissions</a>.
