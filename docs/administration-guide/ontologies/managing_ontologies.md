@@ -8,6 +8,7 @@ parent: Managing Content
 grand_parent: Administration Guide
 permalink: /administration-guide/ontologies/managing_ontologies
 version: "v32"
+audience: [content-admin, web-admin]
 ---
 
 {% include admin_nav.html %}

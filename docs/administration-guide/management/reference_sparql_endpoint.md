@@ -8,6 +8,7 @@ parent: System Management
 grand_parent: Administration Guide
 permalink: /administration-guide/management/reference_sparql_endpoint
 version: "v32"
+audience: [sysadmin, ecosystem-dev]
 ---
 
 {% include admin_nav.html %}

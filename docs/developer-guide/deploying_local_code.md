@@ -6,6 +6,7 @@ status: Draft
 parent: Developer Guide
 permalink: /developer-guide/deploying_local_code
 nav_order: 5
+audience: [ecosystem-dev, deployer]
 ---
 # Deploying local code
 The procedure to deploy your own code in the appliance

@@ -7,6 +7,7 @@ nav_order: 5
 parent: Container Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/container/operations
+audience: [sysadmin, deployer, content-admin]
 ---
 
 {% include shared_admin/container/operations.md %}

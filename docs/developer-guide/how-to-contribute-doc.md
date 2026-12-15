@@ -5,6 +5,8 @@ summary: A guide on how to contribute to this documentation
 parent: Developer Guide
 nav_order: 10
 permalink: /developer-guide/how-to-contribute-doc
+nav_always: true
+audience: []
 ---
 
 This page describes straightforwardly on how to edit and contribute to this documentation. For significant changes, please first discuss the changes via issue, email, or any other method with the owners of this repository. You can also use pull requests on the corresponding GitHub repository.

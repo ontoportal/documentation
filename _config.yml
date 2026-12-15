@@ -251,10 +251,28 @@ defaults:
       audience: [ontologist, consumer]
   - 
     scope:
+      path: "docs/user-guide/documentation/*/about.md"
+      type: "pages"
+    values:
+      audience: [consumer, ontologist, web-admin]
+  - 
+    scope:
+      path: "docs/user-guide/documentation/*/platform_overview/homepage.md"
+      type: "pages"
+    values:
+      audience: [consumer, ontologist, web-admin]
+  - 
+    scope:
+      path: "docs/user-guide/documentation/*/ontology_lifecycle/feedback.md"
+      type: "pages"
+    values:
+      audience: [consumer, ontologist]
+  - 
+    scope:
       path: "docs/user-guide/federation"
       type: "pages"
     values:
-      audience: [consumer, web-admin]
+      audience: [consumer]
   - 
     scope:
       path: "docs/developer-guide/developer-information"

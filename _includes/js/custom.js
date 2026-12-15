@@ -21,9 +21,10 @@
       return;
     }
 
-    var selector = '[data-audience~="' + profile.id + '"]';
+    // Pages marked data-nav-always (home, contributing…) stay, with their sections
+    var selector = '[data-audience~="' + profile.id + '"], [data-nav-always]';
     items.forEach(function (li) {
-      if (li.classList.contains('external') || li.hasAttribute('data-nav-always')) { return; }
+      if (li.classList.contains('external')) { return; }
       if (!li.matches(selector) && !li.querySelector(selector)) { li.hidden = true; }
     });
 
