@@ -2,6 +2,7 @@
 layout: default
 title: Administration Guide
 nav_order: 2
+nav_icon: server
 has_children: true
 has_toc: false
 permalink: /administration-guide/

@@ -58,7 +58,8 @@ The files are structured as follows:
 ### How can screenshots or figures, which vary between portals, be incorporated into the shared files?
 
 1. Put the figure in this path: `assets/images/ontoportal/figures/portal_name/figure_name.png`
-2. Include the figure in the documentation with this command: `{% raw %}[MyFigureTitle]({{site.figures_link}}{{page.portal}}/MyFigure.png){% endraw %}`
+2. Include the figure in the documentation with this command: `{% raw %}![MyFigureTitle]({% include figure_url.html file="MyFigure.png" %}){% endraw %}`
+3. If a portal has no version of the figure, the OntoPortal one is shown, otherwise the EcoPortal one.
 ![images_var_usage]({{site.baseimgs}}/images_var_usage.png)
 
 

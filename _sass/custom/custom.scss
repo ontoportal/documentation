@@ -4,3 +4,41 @@ $pink-200: #e94ee1;
 $pink-300: #dd2cd4;
 
 @import "../documentation_nav";
+
+// OntoPortal main menu
+.site-header {
+  border-top: 3px solid $ontoportal-color;
+}
+
+.nav-icon {
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: 0.5em;
+  vertical-align: -0.15em;
+  color: $link-color;
+}
+
+// First-level sections: bold, separated by a line
+.site-nav > .nav-list:first-child > .nav-list-item {
+  > .nav-list-link {
+    font-weight: 600;
+    color: $body-heading-color;
+  }
+
+  & + .nav-list-item {
+    border-top: 1px solid $border-color;
+  }
+}
+
+// Current page: OntoPortal bar and tint
+.site-nav .nav-list .nav-list-item > .nav-list-link.active {
+  background-image: none;
+  background-color: $ontoportal-tint;
+  box-shadow: inset 3px 0 0 $ontoportal-color;
+  color: $link-color;
+}
+
+// Icons in the breadcrumbs come from the menu links
+.breadcrumb-nav .nav-icon {
+  display: none;
+}

@@ -4,12 +4,12 @@ On the summary page of the semantic artefact, by clicking on the tab “Classes/
 - on the right side, an area containing Details, Visualization, Notes and Mappings related to the selected class/concept is displayed:
   - **Details**: tab showing properties and relationships associated with the selected class/concept (Figure 17-18). Properties like ID, Preferred Name, Definition, and Type can be shown together with other properties,  depending on the resource’s representation model (SKOS; OWL; UMLS; OBO) and on the properties included in the selected semantic artefact. 
 
-    ![View classes of a specific ontology - details]({{site.figures_link}}/{{page.portal}}/Figure17.png)
+    ![View classes of a specific ontology - details]({% include figure_url.html file="Figure17.png" %})
     {: .text-center }
     
     _Figure 17: View classes of a specific ontology - details_
     {: .text-center }
-    ![View classes of a specific thesaurus - details]({{site.figures_link}}/{{page.portal}}/Figure18.png)
+    ![View classes of a specific thesaurus - details]({% include figure_url.html file="Figure18.png" %})
     {: .text-center }
     
     _Figure 18: View classes of a specific thesaurus - details_
@@ -24,7 +24,7 @@ On the summary page of the semantic artefact, by clicking on the tab “Classes/
 Logged in users can click on the "Create new mapping" button to manually insert mappings by selecting the mapping type (i.e. Internal, InterPortal or External) and filling in the following fields: target class, details, mapping description, contact info, source name, comment, mapping relation type.
 For more information about the mapping “Source” click [here]({{ site.baseurl }}/user-guide/platform_overview/tools/{{ page.portal }}#mappings).
 
-![View classed of a specific semantic artefact - mappings]({{site.figures_link}}/{{page.portal}}/Figure19.png)
+![View classed of a specific semantic artefact - mappings]({% include figure_url.html file="Figure19.png" %})
 {: .text-center }
 
 _Figure 19: View classed of a specific semantic artefact - mappings_
