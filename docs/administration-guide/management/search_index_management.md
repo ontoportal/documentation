@@ -8,6 +8,7 @@ parent: System Management
 grand_parent: Administration Guide
 permalink: /administration-guide/management/search_index_management
 version: "v32"
+audience: [sysadmin, content-admin]
 ---
 
 {% include admin_nav.html %}

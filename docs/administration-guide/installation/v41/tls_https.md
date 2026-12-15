@@ -7,6 +7,7 @@ parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 version: "v41"
 permalink: /administration-guide/steps/tls_https/v41
+audience: [sysadmin]
 ---
 
 {% include admin_nav.html %}

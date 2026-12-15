@@ -8,6 +8,7 @@ parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/advanced_configuration
 version: "v32"
+audience: [deployer, sysadmin]
 ---
 
 {% include admin_nav.html %}

@@ -6,6 +6,7 @@ parent: Developer information
 grand_parent: Developer Guide
 permalink: /developer-guide/developer-information/widgets
 nav_order: 3
+audience: [ecosystem-dev, consumer]
 ---
 
 {% include shared_user/developer_information/widgets_intro.md %}

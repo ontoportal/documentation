@@ -8,6 +8,7 @@ parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/allegrograph_configuration/v41
 version: "v41"
+audience: [sysadmin]
 ---
 
 {% include admin_nav.html %}

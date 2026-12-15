@@ -11,7 +11,7 @@ For troubleshooting system operations, see the <a href="{{site.baseurl}}/adminis
 ## Overview
 
 There are 4 main steps to troubleshoot submissions:
-* confirming your ontology is parseable;
+* confirming your ontology is parseable (see [Prepare an ontology for submission]({{site.baseurl}}/user-guide/lifecycle/prepare/OntoPortal) in the User Guide);
 * inspect the ontology parsing logs;
 * retry the parsing processes that previously failed, using the administration page; and
 * understanding OntoPortal's limits on the ontology size.
@@ -112,39 +112,13 @@ Obviously, for ontologies that are larger than 1 to 2 GB—
 we are aware of ontologies that are 32 GB or more—
 we recommend acquiring computational systems with significant dedicated memory resources.
 
-## Check the ontology: Ways to pre-validate an ontology
+## Check the ontology
 
-A good basic test is to make sure the ontology is correctly formatted. 
-Here are several tools you can use to check the ontology is validly formatted.
-(For a list of parseable ontology types, see [Parseable Ontologies]({{site.baseurl}}/administration-guide/ontologies/parseable_ontologies).)
+Ask the submitter to check the file first, as described in the User Guide:
+[Prepare an ontology for submission]({{site.baseurl}}/user-guide/lifecycle/prepare/OntoPortal)
+(supported formats, limits, checks with Protégé, an RDF validator and rapper, common problems).
 
-### With Protégé
-
-If you open the ontology with the Protégé desktop application, 
-it will indicate in its log file any problems that it detects with the ontology.
-(Note you must open the log file to see these problems!)
-Since Protégé uses the same OWLAPI interface as OntoPortal,
-this is an excellent validation step to make sure your ontology parses correctly.
-
-### With an RDF validator
-
-On some occasions Protégé will see an error with the ontology, 
-but do its best to resolve the issue and move on. Typically Protégé logs these errors.
-
-In some other cases Protégé may not detect an error with the ontology,
-for example if a QName contains some unacceptable characters (e.g., `/`, `:`, `,`, `&`).
-OntoPortal can be unexpectedly strict about some of these issues.
-One way to detect these issues ahead of time is to submit your ontology
-to an online validator, for example at [RDF Playground](http://rdfplayground.dcc.uchile.cl/).
-
-Such tools can help find more obscure issues without going to the trouble of 
-downloading a dedicated parser or validator. 
-In general, when using such tools, to see the root cause 
-you may need to review the line flagged with a problem, 
-the one immediately following it, or some lines preceding it.
-
-### With rapper
-
+On the server, you can repeat the last parsing step on the files produced by OntoPortal.
 [Rapper](https://librdf.org/raptor/rapper.html) is an ontology parser used to reprocess
 the xmlrdf ontology produced by previous steps in the ontology parsing process.
 Rapper is more strict than many ontology parsers (like BioPortal's),

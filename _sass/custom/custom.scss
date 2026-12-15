@@ -42,3 +42,82 @@ $pink-300: #dd2cd4;
 .breadcrumb-nav .nav-icon {
   display: none;
 }
+
+// Reader profiles: labels under the title
+.audience-labels {
+  margin-top: 0;
+
+  .audience-labels-title {
+    margin-right: $sp-1;
+    font-size: $font-size-2;
+    color: $grey-dk-000;
+  }
+
+  .label {
+    text-decoration: none;
+  }
+}
+
+// Reader profiles: cards on the home page
+.audience-families {
+  display: grid;
+  gap: $sp-4;
+
+  @include mq(md) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.audience-family-title {
+  margin-top: 0 !important;
+}
+
+.audience-card {
+  padding: $sp-3;
+  margin-bottom: $sp-3;
+  border: 1px solid $border-color;
+  border-left-width: 4px;
+  border-radius: $border-radius;
+
+  p {
+    margin-top: 0;
+    margin-bottom: $sp-2;
+  }
+
+  &.audience-blue { border-left-color: $blue-100; }
+  &.audience-purple { border-left-color: $purple-100; }
+  &.audience-green { border-left-color: $green-200; }
+}
+
+.audience-card-name {
+  font-weight: 600;
+}
+
+.audience-card-description {
+  font-size: $font-size-3;
+}
+
+// Menu filtered by profile
+.site-nav li[hidden] {
+  display: none !important;
+}
+
+.profile-filter {
+  padding: $sp-2 $gutter-spacing-sm;
+  margin-bottom: $sp-2;
+  font-size: $font-size-2;
+  background-color: $ontoportal-tint;
+  border-left: 3px solid $ontoportal-color;
+
+  @include mq(md) {
+    padding-left: $gutter-spacing;
+  }
+}
+
+.profile-filter-reset {
+  display: block;
+  margin-top: $sp-1;
+  color: $link-color;
+  text-decoration: underline;
+  cursor: pointer;
+}

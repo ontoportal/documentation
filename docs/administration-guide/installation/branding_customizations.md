@@ -8,6 +8,7 @@ parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/branding-customizations
 version: "v32"
+audience: [deployer]
 ---
 
 {% include admin_nav.html %}

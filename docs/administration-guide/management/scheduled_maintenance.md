@@ -8,6 +8,7 @@ parent: System Management
 grand_parent: Administration Guide
 permalink: /administration-guide/management/scheduled_maintenance
 version: "v32"
+audience: [web-admin, content-admin]
 ---
 
 {% include admin_nav.html %}

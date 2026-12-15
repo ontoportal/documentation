@@ -1,0 +1,19 @@
+{%- comment -%}
+  OntoPortal: the reader profiles (_data/audiences.yml) as cards. "Show only my
+  pages" filters the menu to the pages labelled for the profile (see
+  _includes/js/custom.js); the choice is kept in the browser.
+{%- endcomment -%}
+<div class="audience-families">
+{%- for family in site.data.audiences %}
+  <div class="audience-family">
+    <h3 class="audience-family-title">{{ family.family }}</h3>
+    {%- for profile in family.profiles %}
+    <div class="audience-card audience-{{ family.color }}">
+      <p class="audience-card-name"><a href="{{ '/audiences/' | relative_url }}#{{ profile.id }}">{{ profile.name }}</a></p>
+      <p class="audience-card-description">{{ profile.description }}</p>
+      <button type="button" class="btn btn-outline audience-set" data-set-profile="{{ profile.id }}" data-profile-name="{{ profile.name }}">Show only my pages</button>
+    </div>
+    {%- endfor %}
+  </div>
+{%- endfor %}
+</div>

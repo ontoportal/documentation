@@ -7,6 +7,7 @@ parent: OntoPortal Federation
 grand_parent: User Guide
 permalink: /user-guide/federation/setup_federation
 nav_order: 5
+audience: [sysadmin, web-admin]
 ---
 
 {% include shared_user/federation/setup_federation.md %}

@@ -8,6 +8,7 @@ parent: System Management
 grand_parent: Administration Guide
 permalink: /administration-guide/management/routine_operations
 version: "v32"
+audience: [sysadmin, web-admin, content-admin]
 ---
 
 {% include admin_nav.html %}

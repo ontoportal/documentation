@@ -6,6 +6,7 @@ nav_order: 12
 parent: Virtual Appliance Installation
 grand_parent: Administration Guide
 permalink: /administration-guide/steps/4store_configuration
+audience: [sysadmin]
 ---
 
 {: .note }

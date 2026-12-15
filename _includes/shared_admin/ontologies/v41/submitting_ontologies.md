@@ -12,20 +12,14 @@ The ontology processing includes:
 
 ## As an OntoPortal user with the UI
 
-A regular user of OntoPortal can submit ontologies by going to the Browse page
-and clicking on the `Submit Ontology` button.
-
-The first metadata form asks about characteristics of the ontology.
-Once this form is complete, the user is prompted for information about
-the first _submission_ (version) of the ontology.
-
-Detailed information for submitting ontologies can be found online
-in the API documentation of your appliance, at
-`https://{your_appliance_ip_or_domain_name}:8443/documentation`,
-or in the <a href="https://www.bioontology.org/wiki/BioPortal_Help#Submitting_an_ontology">BioPortal documentation on submissions</a>.
+Users submit ontologies from the web interface, as described in the User Guide:
+[Prepare an ontology]({{site.baseurl}}/user-guide/lifecycle/prepare/OntoPortal) and
+[Submit new ontologies]({{site.baseurl}}/user-guide/lifecycle/submit/OntoPortal).
 
 {: .note }
-> Container installation: the web interface (`ontoportal_web_ui`) uses a single "Submit new ontology" form in three steps (Details, General information, Dates and contacts). The ontology can be uploaded as a file, loaded from a URL, or submitted as metadata only.
+> The User Guide describes the current web interface (`ontoportal_web_ui`, used by container installations).
+> The Virtual Appliance ships an older interface: the button on the Browse page is `Submit Ontology`,
+> and a first form describes the ontology, then a second one its first _submission_ (version).
 
 ## As an OntoPortal user with the API
 
@@ -72,5 +66,5 @@ You can also see the latest log from the Ontology Administration tab of the Admi
 See <a href="{{site.baseurl}}/administration-guide/ontologies/troubleshooting_submissions">Troubleshooting Submissions</a> for more information.
 
 For further information about ontology parsing,
-please see <a href="{{site.baseurl}}/administration-guide/ontologies/parseable_ontologies">Parseable Ontologies</a>
+please see <a href="{{site.baseurl}}/user-guide/lifecycle/prepare/OntoPortal">Prepare an ontology for submission</a>
 and <a href="{{site.baseurl}}/administration-guide/ontologies/troubleshooting_submissions">Troubleshooting Submissions</a>.
