@@ -2,7 +2,7 @@ The Browser tool allows users to search for {{page.atoms}}. When opening the bro
 1. scroll the full list of {{page.atoms}} and select one to see more detailed information (Browse all);
 2. type the {{page.atom}} name or abbreviation in the Search bar.
 
-![Browser Page]({{site.figures_link}}/{{page.portal}}/browse.png)
+![Browser Page]({% include figure_url.html file="browse.png" %})
 {: .text-center }
 
 _Figure 3: Browser page_

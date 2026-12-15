@@ -24,7 +24,7 @@ Logged in users can navigate to the [Browse page]({{page.purl}}ontologies) and c
 
 Check the “Subscribe to email notifications for new notes” box to receive updates from users of the {{ page.portal }} community.
 
-![Wizard for the submission of a new {{ page.atom }}]({{site.figures_link}}/{{page.portal}}/Figure43.png)
+![Wizard for the submission of a new {{ page.atom }}]({% include figure_url.html file="Figure43.png" %})
 {: .text-center }
 
 _Figure 43:  Wizard for the submission of a new {{page.atom}}_
@@ -36,7 +36,7 @@ To request the DOI, you can check the box “*Check this box if your asset has n
 LifeWatch ERIC is a member of [DataCite](https://datacite.org/) and it can provide a [Digital Object Identifier (DOI)](https://www.doi.org/) to {{page.atoms}} that do not have one. DOIs allow {{page.atoms}} to be cited in scientific publications or elsewhere in a reliable and sustainable way. {{ page.portal }} assigns a DOI only upon verification and validation of the {{page.atom}}. The DOI is connected to the metadata of the resource as well as to its digital location (e.g. the URL) where all the details about the resource are available.
 For more detailed information about metadata properties, refer to the General Information of the Metadata schema table.
 
-![Wizard for adding/editing metadata of the submission for {{page.atoms}}]({{site.figures_link}}/{{page.portal}}/Figure44.png)
+![Wizard for adding/editing metadata of the submission for {{page.atoms}}]({% include figure_url.html file="Figure44.png" %})
 {: .text-center }
 
 _Figure 44:  Wizard for adding/editing metadata of the submission for {{page.atoms}}._

@@ -1,5 +1,5 @@
 ### Submissions
-![Submissions table]({{site.figures_link}}/{{page.portal}}/Figure16.png)
+![Submissions table]({% include figure_url.html file="Figure16.png" %})
 {: .text-center }
 
 _Figure 16: Submissions table_

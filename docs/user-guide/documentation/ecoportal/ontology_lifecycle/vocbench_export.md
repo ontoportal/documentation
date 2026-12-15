@@ -19,7 +19,7 @@ The “Export data” panel consists of three sections as shown in Figure 41:
 - _Deployment_: this section allows the configuration of the data destination. Users can choose from a dropdown menu whether the data will be saved to file, exported to a triple store, or sent to a custom destination. The target of the EcoPortal Deployer is considered a triple store.
 
 
-![Global Data Management export]({{site.figures_link}}/{{page.portal}}/Figure41.png)
+![Global Data Management export]({% include figure_url.html file="Figure41.png" %})
 {: .text-center }
 
 _Figure 41:  Global Data Management export_
@@ -47,7 +47,7 @@ The warning sign on the right of the widget associated with the EcoPortal Deploy
 - _Resource type (mandatory)_: a description of the semantic artefact. The format is open, but the user can choose among the drop down list available (i.e. Authority file, Controlled Vocabulary, Glossary, Ontology, Thesaurus).
 - _Resource type general (mandatory)_: the general type of resource.
 
-![EcoPortal configuration wizard]({{site.figures_link}}/{{page.portal}}/Figure42.png)
+![EcoPortal configuration wizard]({% include figure_url.html file="Figure42.png" %})
 {: .text-center }
 
 _Figure 42:  EcoPortal configuration wizard_
