@@ -2,4 +2,4 @@
 {%- if nav_page_url != page.url %}
 <meta name="ontoportal-nav-url" content="{{ nav_page_url | relative_url }}">
 {%- endif %}
-<link rel="stylesheet" href="{{ '/assets/css/ontoportal-motion.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/ontoportal-motion.css' | relative_url }}?v={{ site.time | date: '%s' }}">
