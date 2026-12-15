@@ -1,3 +1,6 @@
 {%- if site.footer_content -%}
   <p class="text-small text-grey-dk-100 mb-0">Copyright &copy; {{ site.time | date: '%Y' }} {{ site.footer_content }}</p>
 {%- endif -%}
+{%- if page.url contains "/user-guide/" -%}
+  <p class="text-small mb-0"><a href="{{ '/user-guide/contribute' | relative_url }}">How to contribute to the User Guide</a></p>
+{%- endif -%}
