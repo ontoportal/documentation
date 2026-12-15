@@ -2,6 +2,7 @@
 layout: default
 title: User Guide
 nav_order: 2
+nav_icon: book
 has_children: true
 has_toc: false
 permalink: /user-guide/

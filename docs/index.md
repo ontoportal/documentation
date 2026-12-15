@@ -2,6 +2,7 @@
 layout: default
 title: Home
 nav_order: 1
+nav_icon: home
 summary: "This OntoPortal documentation home page hosts all the separate OntoPortal topics and is hosted on GitHub Pages."
 permalink: /
 ---
