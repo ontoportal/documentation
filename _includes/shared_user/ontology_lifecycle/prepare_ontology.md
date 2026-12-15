@@ -10,6 +10,10 @@ OWL {{page.atoms}} are loaded with the [OWL API](https://github.com/owlcs/owlapi
 
 SKOS vocabularies must follow a few rules to be displayed properly: see [SKOS Support]({{site.baseurl}}/user-guide/lifecycle/skos_support/{{page.portal}}).
 
+## Metadata
+
+Describe the {{page.atom}} with good metadata: they make it findable and count in its FAIR score. The [Metadata guidelines]({{site.baseurl}}/user-guide/metadata_guidelines/{{page.portal}}) explain how to fill in each attribute.
+
 ## Limits
 
 - **Size.** Very large files are hard to process: BioPortal has trouble with files above about 1.5 GB. Converting the file to Turtle reduces its size and can make it manageable.

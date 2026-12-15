@@ -16,6 +16,10 @@
 version: 0.7.0
 url: "https://ontoportal.github.io" # the base hostname & protocol for your site
 baseimgs: "/documentation/assets/images/ontoportal"
+# OntoPortal Federation Metadata Guidelines (Editorial Board): web interface and PDF.
+# The interface moves to the OntoPortal GitHub at publication: change the URL here.
+metadata_guidelines_url: "https://martinapulieri.github.io/OntoPortalGuidelinesUI/"
+metadata_guidelines_pdf: ""
 figures_link: "/documentation/assets/images/ontoportal/figures"
 opva: OntoPortal Virtual Appliance
 opva_version: Virtual Appliance 4.1
@@ -273,6 +277,12 @@ defaults:
       type: "pages"
     values:
       audience: [consumer]
+  - 
+    scope:
+      path: "docs/user-guide/documentation/*/metadata_guidelines.md"
+      type: "pages"
+    values:
+      audience: [ontologist, web-admin]
   - 
     scope:
       path: "docs/developer-guide/developer-information"

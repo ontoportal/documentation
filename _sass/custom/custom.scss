@@ -121,3 +121,12 @@ $pink-300: #dd2cd4;
   text-decoration: underline;
   cursor: pointer;
 }
+
+// Metadata guidelines interface (iframe)
+iframe.metadata-guidelines {
+  width: 100%;
+  height: 85vh;
+  margin-top: $sp-4;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+}
