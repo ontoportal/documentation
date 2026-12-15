@@ -14,4 +14,4 @@ In the interface below, filter the attributes by usage (mandatory, recommended, 
   {%- endif %}
 </p>
 
-<iframe class="metadata-guidelines" style="width: 100%; height: 85vh; min-height: 30rem;" src="{{ site.metadata_guidelines_url }}" title="OntoPortal Federation Metadata Guidelines" loading="lazy"></iframe>
+<iframe class="metadata-guidelines" style="height: 85vh; min-height: 30rem;" src="{{ site.metadata_guidelines_url }}" title="OntoPortal Federation Metadata Guidelines" loading="lazy"></iframe>

@@ -134,9 +134,30 @@ $pink-300: #dd2cd4;
   }
 }
 
+// On wide pages, the menu keeps its minimum width instead of growing on
+// large screens, to leave the room to the content.
+body:has(.main-wide) {
+  @include mq(lg) {
+    .side-bar {
+      width: $nav-width;
+    }
+
+    .side-bar + .main {
+      margin-left: $nav-width;
+    }
+  }
+}
+
 // Metadata guidelines interface (iframe)
 iframe.metadata-guidelines {
   width: 100%;
+
+  // use the side margins of the content area too
+  @include mq(md) {
+    width: calc(100% + #{2 * $gutter-spacing} - #{$sp-4});
+    margin-left: calc(#{$sp-2} - #{$gutter-spacing});
+  }
+
   height: 85vh;
   margin-top: $sp-4;
   border: 1px solid $border-color;
