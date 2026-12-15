@@ -94,7 +94,7 @@ function disableHeadStyleSheets() {
 
 function initSearch() {
   var request = new XMLHttpRequest();
-  request.open('GET', '{{ "assets/js/search-data.json" | relative_url }}', true);
+  request.open('GET', '{{ "assets/js/search-data.json" | relative_url }}?v={{ site.time | date: "%s" }}', true); // OntoPortal: ?v= to load the new index after each publication
 
   request.onload = function(){
     if (request.status >= 200 && request.status < 400) {
