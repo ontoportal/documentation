@@ -103,6 +103,9 @@ mermaid:
 # Enable or disable heading anchors
 heading_anchors: true
 
+# Copy button on code blocks
+enable_copy_code_button: true
+
 # Aux links for the upper right navigation
 aux_links:
   "OntoPortal on GitHub":
@@ -170,6 +173,7 @@ ga_tracking_anonymize_ip: true # Use GDPR compliant Google Analytics settings (t
 
 plugins:
   - jekyll-seo-tag
+  - jekyll-include-cache
   - jekyll-redirect-from
 
 kramdown:
