@@ -134,17 +134,16 @@ $pink-300: #dd2cd4;
   }
 }
 
-// On wide pages, the menu keeps its minimum width instead of growing on
-// large screens, to leave the room to the content.
-body:has(.main-wide) {
-  @include mq(lg) {
-    .side-bar {
-      width: $nav-width;
-    }
+// On large screens the menu keeps its width on the left instead of growing
+// to center the page; the text keeps its reading width (wide pages use the
+// rest of the screen).
+@include mq(lg) {
+  .side-bar {
+    width: $nav-width;
+  }
 
-    .side-bar + .main {
-      margin-left: $nav-width;
-    }
+  .side-bar + .main {
+    margin-left: $nav-width;
   }
 }
 
