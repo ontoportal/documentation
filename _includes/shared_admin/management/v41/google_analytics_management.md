@@ -1,6 +1,6 @@
 # Google Analytics Management
 
-For optional browser-side Matomo tracking and active analytics cookie consent, see [Matomo Analytics and Cookie Consent]({% link docs/administration-guide/management/matomo_cookie_consent_management.md %}).
+For optional browser-side Matomo tracking and active analytics cookie consent, see [Matomo Analytics and Cookie Consent]({{ site.baseurl }}/administration-guide/management/matomo_cookie_consent_management).
 
 ## Adding Google Analytics to the {{site.opva}}
 
