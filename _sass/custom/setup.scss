@@ -1,6 +1,8 @@
 // OntoPortal: variables read before the color scheme
 
-$link-color: #2c84fa; // $blue-000, the OntoPortal link color
+// Links: dark OntoPortal teal, contrast 5.3:1 on white (WCAG AA)
+$link-color: #24786e;
+$ontoportal-tint: #e6f4f2;
 
 // Portal colors (portal switcher of the User Guide)
 $ontoportal-color: #37AEA0;
