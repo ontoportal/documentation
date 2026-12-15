@@ -1,0 +1,16 @@
+{%- comment -%}
+  OntoPortal: labels of the reader profiles of the current page (page.audience),
+  each linking to its section of the "Documentation by profile" page.
+{%- endcomment -%}
+{%- if page.audience and page.audience.size > 0 -%}
+<p class="audience-labels">
+  <span class="audience-labels-title">For:</span>
+  {%- for family in site.data.audiences -%}
+    {%- for profile in family.profiles -%}
+      {%- if page.audience contains profile.id %}
+  <a class="label label-{{ family.color }}" href="{{ '/audiences/' | relative_url }}#{{ profile.id }}" title="{{ profile.description }}">{{ profile.name }}</a>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor %}
+</p>
+{%- endif -%}

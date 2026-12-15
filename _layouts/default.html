@@ -25,6 +25,7 @@ layout: table_wrappers
           {% if page.status %}
             <p><span class="label">{{ page.status }}</span></p>
           {% endif %}
+          {% include audience_labels.html %}
           {% if page.display_ontoportal_icons == true %}
             {% include documentation_nav.html %}
           {% endif %}
