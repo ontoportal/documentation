@@ -184,7 +184,7 @@ iframe.metadata-guidelines {
   align-items: center;
   justify-content: center;
   padding: $sp-4;
-  background: rgb(0, 0, 0, 0.85);
+  background: transparentize(#000, 0.15);
   cursor: zoom-out;
 
   img {
@@ -207,7 +207,7 @@ iframe.metadata-guidelines {
   line-height: 1;
   color: $white;
   cursor: pointer;
-  background: rgb(0, 0, 0, 0.7);
+  background: transparentize(#000, 0.3);
   border: 2px solid $white;
   border-radius: 50%;
 }
