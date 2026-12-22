@@ -10,7 +10,7 @@ permalink: /
 
 # OntoPortal Documentation
 
-OntoPortal is an open-source software stack for building ontology and semantic artefact repositories. This documentation explains how to use a portal, run one, and build on it.
+OntoPortal is an open-source software stack for building ontology and semantic artefact repositories. This documentation explains how to use a portal, run one, and build on it. [About us]({{site.baseurl}}/about-us) tells its history and the OntoPortal Alliance behind it.
 
 ### Where do you want to start?
 
@@ -25,10 +25,6 @@ Choose your profile to see its pages. **Show only my pages** keeps only these pa
 - 💻 **[Developer Guide]({{site.baseurl}}/developer-guide)**: use the API and widgets, or contribute to the software and to this documentation.
 
 The User Guide can be customized for a portal (AgroPortal, EcoPortal, EarthPortal). Select your portal at the top of the User Guide; if yours has no customized version, use the default OntoPortal one.
-
-### About OntoPortal
-
-OntoPortal comes from BioPortal, developed by the [Stanford Center for Biomedical Informatics Research](https://bmir.stanford.edu/), and from AgroPortal, developed at [LIRMM](https://www.lirmm.fr) and now maintained at INRAE. The [OntoPortal Alliance](https://ontoportal.org) is the consortium that maintains the software. It powers BioPortal, AgroPortal, EcoPortal and MatPortal, among others, and over 135 registered appliance installations worldwide.
 
 ### License and contributing
 
