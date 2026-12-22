@@ -67,3 +67,74 @@
     });
   });
 })();
+
+// OntoPortal: click on an image of a page to see it large, in a pop-up.
+// Close with a click, the Escape key or the close button. Images inside a
+// link, and images shown at their full size, are left alone.
+(function () {
+  var overlay = null;
+  var opener = null;
+
+  function close() {
+    if (!overlay) { return; }
+    overlay.remove();
+    overlay = null;
+    document.documentElement.classList.remove('lightbox-open');
+    if (opener) { opener.focus(); opener = null; }
+  }
+
+  function open(image) {
+    close();
+    opener = image;
+    overlay = document.createElement('div');
+    overlay.className = 'lightbox';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', image.alt || 'Image');
+
+    var large = document.createElement('img');
+    large.src = image.currentSrc || image.src;
+    large.alt = image.alt;
+    overlay.appendChild(large);
+
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'lightbox-close';
+    button.setAttribute('aria-label', 'Close the image');
+    button.textContent = '\u00d7';
+    overlay.appendChild(button);
+
+    overlay.addEventListener('click', close);
+    document.documentElement.classList.add('lightbox-open');
+    document.body.appendChild(overlay);
+    button.focus();
+  }
+
+  function enlargeable(image) {
+    return image.naturalWidth > image.clientWidth + 8;
+  }
+
+  function prepare(image) {
+    if (image.closest('a') || image.classList.contains('no-lightbox')) { return; }
+    function mark() {
+      if (!enlargeable(image)) { return; }
+      image.classList.add('zoomable');
+      image.tabIndex = 0;
+      image.setAttribute('role', 'button');
+      image.setAttribute('aria-label', (image.alt ? image.alt + '. ' : '') + 'Click to enlarge');
+    }
+    if (image.complete) { mark(); } else { image.addEventListener('load', mark); }
+    image.addEventListener('click', function () { if (image.classList.contains('zoomable')) { open(image); } });
+    image.addEventListener('keydown', function (event) {
+      if ((event.key === 'Enter' || event.key === ' ') && image.classList.contains('zoomable')) {
+        event.preventDefault();
+        open(image);
+      }
+    });
+  }
+
+  document.addEventListener('keydown', function (event) { if (event.key === 'Escape') { close(); } });
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.main-content img').forEach(prepare);
+  });
+})();
