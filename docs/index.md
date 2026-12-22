@@ -8,40 +8,31 @@ summary: "This OntoPortal documentation home page hosts all the separate OntoPor
 permalink: /
 ---
 
-# Welcome to the OntoPortal Documentation
+# OntoPortal Documentation
 
-### About us
+OntoPortal is an open-source software stack for building ontology and semantic artefact repositories. This documentation explains how to use a portal, run one, and build on it.
 
-OntoPortal is an open-source software stack for building ontology and semantic artefact repositories. It originates from BioPortal, developed by the [Stanford Center for Biomedical Informatics Research](https://bmir.stanford.edu/), and from AgroPortal, originally developed at [LIRMM](https://www.lirmm.fr) (Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier) and now maintained at INRAE.
-
-The [OntoPortal Alliance](https://ontoportal.org) is a consortium of research and infrastructure teams dedicated to promoting semantic services across scientific disciplines. It develops and maintains the shared OntoPortal open-source software, currently powering repositories such as BioPortal, AgroPortal, EcoPortal, and MatPortal, as well as over 135 registered appliance installations worldwide. The Alliance operates as an open community, coordinated through GitHub and sustained through annual workshops.
-
-### How this documentation is organized
-
-This documentation is structured into three complementary guides, each targeting a different audience:
-
-- 📖 **[User Guide]({{site.baseurl}}/user-guide)** — for **end users** who browse, search, and exploit ontologies and semantic artefacts through an OntoPortal portal.
-- 🛠️ **[Administration Guide]({{site.baseurl}}/administration-guide)** — for **administrators** who install, configure, and maintain their own OntoPortal appliance.
-- 💻 **[Developer Guide]({{site.baseurl}}/developer-guide)** — for **developers** who integrate OntoPortal into their applications (APIs, widgets) or contribute to the software and this documentation.
-
-> 💡 The **User Guide** may be customized for a specific OntoPortal instance (e.g., AgroPortal, EcoPortal, EarthPortal). Select your portal at the top of the User Guide; if your portal does not provide a customized version, refer to the **default OntoPortal** User Guide.
-
-### Find the documentation for your profile
+### Where do you want to start?
 
 Choose your profile to see its pages. **Show only my pages** keeps only these pages in the menu; the button at the top of the menu shows all pages again.
 
 {% include audience_cards.html %}
 
-### License
+### The three guides
 
-The OntoPortal software is distributed under the [BSD-2-Clause license](https://opensource.org/license/bsd-2-clause). For license details of each component, see the corresponding code repositories.
+- 📖 **[User Guide]({{site.baseurl}}/user-guide)**: browse, search and reuse ontologies in a portal, or submit your own.
+- 🛠️ **[Administration Guide]({{site.baseurl}}/administration-guide)**: install, configure and maintain a portal.
+- 💻 **[Developer Guide]({{site.baseurl}}/developer-guide)**: use the API and widgets, or contribute to the software and to this documentation.
 
-### Contributing
+The User Guide can be customized for a portal (AgroPortal, EcoPortal, EarthPortal). Select your portal at the top of the User Guide; if yours has no customized version, use the default OntoPortal one.
 
-See the section [How to contribute to the doc]({{site.baseurl}}/developer-guide/how-to-contribute-doc), to know about maintaining and contributing to this documentation.
+### About OntoPortal
 
-OntoPortal Alliance is committed to fostering a welcoming community. View our [Contributing and Code of Conduct]({{site.baseurl}}/developer-guide/code-of-conduct).
+OntoPortal comes from BioPortal, developed by the [Stanford Center for Biomedical Informatics Research](https://bmir.stanford.edu/), and from AgroPortal, developed at [LIRMM](https://www.lirmm.fr) and now maintained at INRAE. The [OntoPortal Alliance](https://ontoportal.org) is the consortium that maintains the software. It powers BioPortal, AgroPortal, EcoPortal and MatPortal, among others, and over 135 registered appliance installations worldwide.
 
+### License and contributing
+
+The software is distributed under the [BSD-2-Clause license](https://opensource.org/license/bsd-2-clause); see each code repository for the license of its component. To improve this documentation, see [How to contribute to the doc]({{site.baseurl}}/developer-guide/how-to-contribute-doc). The Alliance is committed to a welcoming community: read the [Contributing and Code of Conduct]({{site.baseurl}}/developer-guide/code-of-conduct).
 
 ### Contact
 
