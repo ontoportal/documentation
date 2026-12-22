@@ -84,9 +84,17 @@ $pink-300: #dd2cd4;
     margin-bottom: $sp-2;
   }
 
-  &.audience-blue { border-left-color: $blue-100; }
-  &.audience-purple { border-left-color: $purple-100; }
-  &.audience-green { border-left-color: $green-200; }
+  &.audience-blue {
+    border-left-color: $blue-100;
+  }
+
+  &.audience-purple {
+    border-left-color: $purple-100;
+  }
+
+  &.audience-green {
+    border-left-color: $green-200;
+  }
 }
 
 .audience-card-name {
