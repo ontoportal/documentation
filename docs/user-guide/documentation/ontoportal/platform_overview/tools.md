@@ -19,10 +19,10 @@ nav_order: 2
 {% include shared_user/platform_overview/tools/search/search-ontoportal.md %}
 
 ### Annotator
-{% include shared_user/platform_overview/tools/annotator/annotator.md  %}
+{% include shared_user/platform_overview/tools/annotator/annotator-ontoportal.md %}
 
 ### Recommender
-{% include shared_user/platform_overview/tools/recommender/recommender.md  %}
+{% include shared_user/platform_overview/tools/recommender/recommender-ontoportal.md %}
 
 ### Mappings
 The Mappings tool enables the association of two or more terms in different semantic
