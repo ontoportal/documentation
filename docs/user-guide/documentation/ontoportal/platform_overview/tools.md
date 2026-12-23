@@ -16,7 +16,7 @@ nav_order: 2
 {% include shared_user/platform_overview/tools/browse/browse-ontoportal.md %}
 
 ### Search
-{% include shared_user/platform_overview/tools/search/search.md  %}
+{% include shared_user/platform_overview/tools/search/search-ontoportal.md %}
 
 ### Annotator
 {% include shared_user/platform_overview/tools/annotator/annotator.md  %}
