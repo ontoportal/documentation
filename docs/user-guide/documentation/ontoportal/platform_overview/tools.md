@@ -13,9 +13,7 @@ nav_order: 2
 {% include shared_user/platform_overview/tools/tools.md  %}
 
 ### Browse
-{% include shared_user/platform_overview/tools/browse/browse.md  %}
-{% include shared_user/platform_overview/tools/browse/filters.md  %}
-{% include shared_user/platform_overview/tools/browse/submit.md  %}
+{% include shared_user/platform_overview/tools/browse/browse-ontoportal.md %}
 
 ### Search
 {% include shared_user/platform_overview/tools/search/search.md  %}
