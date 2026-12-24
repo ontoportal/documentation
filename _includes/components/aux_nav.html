@@ -7,6 +7,9 @@
           target="_blank" rel="noopener noreferrer"
           {% endif %}
         >
+          {%- comment -%} OntoPortal: GitHub icon, like the one of the menu {%- endcomment -%}
+          {%- assign aux_url = link.last | join: '' -%}
+          {%- if aux_url contains 'github.com' %}<svg class="nav-icon" aria-hidden="true"><use xlink:href="#svg-nav-github"></use></svg>{% endif -%}
           {{ link.first }}
         </a>
       </li>

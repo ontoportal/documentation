@@ -285,3 +285,23 @@
     }
   });
 })();
+
+// OntoPortal: the links to other sites open in a new tab, and say so to screen readers. A link
+// that already has a target (set in the page or in _config.yml) keeps it.
+(function () {
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      if (!/^https?:$/.test(link.protocol) || link.host === window.location.host) { return; }
+      var target = link.getAttribute('target');
+      if (target && target !== '_blank') { return; }
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener noreferrer');
+      if (!link.querySelector('.new-tab-hint')) {
+        var hint = document.createElement('span');
+        hint.className = 'sr-only new-tab-hint';
+        hint.textContent = ' (opens in a new tab)';
+        link.appendChild(hint);
+      }
+    });
+  });
+})();

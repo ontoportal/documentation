@@ -28,6 +28,7 @@
               target="_blank" rel="noopener noreferrer"
             {% endif %}
           >
+            {%- if node.nav_icon %}<svg class="nav-icon" aria-hidden="true"><use xlink:href="#svg-nav-{{ node.nav_icon }}"></use></svg>{% endif -%}
             {{ node.title }}
             {% unless node.hide_icon %}<svg viewBox="0 0 24 24" aria-labelledby="svg-external-link-title"><use xlink:href="#svg-external-link"></use></svg>{% endunless %}
           </a>
