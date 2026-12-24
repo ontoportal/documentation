@@ -539,3 +539,30 @@ details.fold {
   color: $white;
   background-color: $ontoportal-button;
 }
+
+// Mermaid diagrams (a ```mermaid block, see _includes/components/mermaid.html): a framed figure
+// instead of a code block
+pre.mermaid-figure {
+  padding: $sp-3;
+  margin: $sp-4 0;
+  overflow-x: auto;
+  font-family: $body-font-family;
+  text-align: center;
+  white-space: normal;
+  background: none;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  box-shadow: none;
+
+  code {
+    display: block;
+    padding: 0;
+    font-family: inherit;
+    background: none;
+  }
+
+  svg {
+    max-width: 100%;
+    height: auto;
+  }
+}

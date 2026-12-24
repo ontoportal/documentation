@@ -21,11 +21,33 @@ If a user is using a custom mermaid file and doesn't specify a version, we defau
   import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@{{ site.mermaid.version }}/dist/mermaid.esm.min.mjs';
   {% endif %}
 
+  /* OntoPortal: the diagrams take the colours of the colour scheme (light or dark) and are drawn
+     again when the reader switches (event sent by _includes/js/custom.js). Block comments only:
+     the pages are compressed, and a line comment would hide the code that follows it. */
   var config = {% include mermaid_config.js %};
-  mermaid.initialize(config);
-  mermaid.run({
-    querySelector: '.language-mermaid',
+  var colours = {
+    light: { primaryColor: '#e6f4f2', primaryTextColor: '#27262b', primaryBorderColor: '#24786e', lineColor: '#5c5962', secondaryColor: '#f5f6fa', tertiaryColor: '#ffffff', clusterBkg: '#f5f6fa', clusterBorder: '#c2c0c8', edgeLabelBackground: '#ffffff' },
+    dark: { primaryColor: '#1b3a36', primaryTextColor: '#e6e1e8', primaryBorderColor: '#37aea0', lineColor: '#a8a5ad', secondaryColor: '#302d36', tertiaryColor: '#27262b', clusterBkg: '#302d36', clusterBorder: '#5c5962', edgeLabelBackground: '#27262b' }
+  };
+  var diagrams = Array.prototype.slice.call(document.querySelectorAll('.language-mermaid'));
+  diagrams.forEach(function (node) {
+    node.setAttribute('data-source', node.textContent);
+    if (node.parentNode.tagName === 'PRE') { node.parentNode.classList.add('mermaid-figure'); }
   });
+
+  function draw(scheme) {
+    config.theme = 'base';
+    config.themeVariables = colours[scheme === 'dark' ? 'dark' : 'light'];
+    mermaid.initialize(config);
+    diagrams.forEach(function (node) {
+      node.removeAttribute('data-processed');
+      node.textContent = node.getAttribute('data-source');
+    });
+    mermaid.run({ nodes: diagrams });
+  }
+
+  draw(document.documentElement.getAttribute('data-scheme'));
+  document.addEventListener('ontoportal:scheme', function (event) { draw(event.detail); });
 </script>
 
 {% else %}

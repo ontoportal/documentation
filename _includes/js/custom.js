@@ -281,6 +281,7 @@
         show(scheme);
         try { localStorage.setItem(KEY, scheme); } catch (e) {}
         swap(scheme);
+        document.dispatchEvent(new CustomEvent('ontoportal:scheme', { detail: scheme }));
       });
     }
   });
