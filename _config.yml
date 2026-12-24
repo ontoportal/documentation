@@ -100,7 +100,7 @@ search:
 mermaid:
   # Version of mermaid library
   # Pick an available version from https://cdn.jsdelivr.net/npm/mermaid/
-  version: "9.1.6"
+  version: "13.0.0"
   # Put any additional configuration, such as setting the theme, in _includes/mermaid_config.js
   # See also docs/ui-components/code
 
@@ -116,16 +116,18 @@ aux_links:
     - "//github.com/ontoportal"
 
 # Makes Aux links open in a new tab. Default is false
-aux_links_new_tab: false
+aux_links_new_tab: true
 
 # Sort order for navigation links
 # nav_sort: case_insensitive # default, equivalent to nil
 nav_sort: case_sensitive # Capital letters sorted before lowercase
 
-# External navigation links
+# External navigation links open in a new tab
+nav_external_links_new_tab: true
 nav_external_links:
   - title: OntoPortal on GitHub
     url: https://github.com/ontoportal
+    nav_icon: github
 
 # Footer content
 # appears at the bottom of every page's main content

@@ -235,3 +235,74 @@
     layout();
   });
 })();
+
+// Dark mode: the button in the header (the first choice is made in _includes/head.html, before the
+// page is drawn). The new stylesheet is loaded before the old one is removed, so the page does not blink.
+(function () {
+  var KEY = 'ontoportal-docs-scheme';
+
+  function swap(scheme) {
+    var old = document.getElementById('jtd-main-stylesheet');
+    var next = old.cloneNode(false);
+    next.removeAttribute('id');
+    next.href = old.href.replace(/just-the-docs-(default|dark)\.css/, 'just-the-docs-' + (scheme === 'dark' ? 'dark' : 'default') + '.css');
+    next.addEventListener('load', function () {
+      old.parentNode.removeChild(old);
+      next.id = 'jtd-main-stylesheet';
+    });
+    old.parentNode.insertBefore(next, old.nextSibling);
+
+    var print = document.getElementById('jtd-print-stylesheet');
+    if (scheme === 'dark' && !print) {
+      print = document.createElement('link');
+      print.rel = 'stylesheet';
+      print.media = 'print';
+      print.id = 'jtd-print-stylesheet';
+      print.href = old.href.replace(/just-the-docs-(default|dark)\.css/, 'just-the-docs-default.css');
+      old.parentNode.insertBefore(print, old.nextSibling);
+    } else if (scheme !== 'dark' && print) {
+      print.parentNode.removeChild(print);
+    }
+    document.getElementById('jtd-head-nav-stylesheet').disabled = true;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var buttons = document.querySelectorAll('.scheme-toggle');
+    var root = document.documentElement;
+    function show(scheme) {
+      for (var i = 0; i < buttons.length; i++) { buttons[i].setAttribute('aria-pressed', scheme === 'dark' ? 'true' : 'false'); }
+    }
+    show(root.getAttribute('data-scheme'));
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener('click', function () {
+        var scheme = root.getAttribute('data-scheme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-scheme', scheme);
+        root.style.colorScheme = scheme;
+        show(scheme);
+        try { localStorage.setItem(KEY, scheme); } catch (e) {}
+        swap(scheme);
+        document.dispatchEvent(new CustomEvent('ontoportal:scheme', { detail: scheme }));
+      });
+    }
+  });
+})();
+
+// OntoPortal: the links to other sites open in a new tab, and say so to screen readers. A link
+// that already has a target (set in the page or in _config.yml) keeps it.
+(function () {
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      if (!/^https?:$/.test(link.protocol) || link.host === window.location.host) { return; }
+      var target = link.getAttribute('target');
+      if (target && target !== '_blank') { return; }
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener noreferrer');
+      if (!link.querySelector('.new-tab-hint')) {
+        var hint = document.createElement('span');
+        hint.className = 'sr-only new-tab-hint';
+        hint.textContent = ' (opens in a new tab)';
+        link.appendChild(hint);
+      }
+    });
+  });
+})();

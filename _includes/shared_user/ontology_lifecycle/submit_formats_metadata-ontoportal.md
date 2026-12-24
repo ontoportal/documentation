@@ -5,6 +5,8 @@ In the **Representation language** field, choose the model of the file that you 
 
 ### Crop Ontology files (TDV5)
 
+<span class="label label-new">New in 3.6</span>
+
 **TDV5** is the Crop Ontology template: an Excel file where each row describes a variable with its trait, its method and its scale. {{ page.portal }} converts it to OWL when it processes the submission, so that the crop dictionary can be browsed like any ontology. Choose **TDV5** as the representation language and upload the `.xlsx` file. The form links to the Crop Ontology guidelines for the template.
 
 The file must have:
