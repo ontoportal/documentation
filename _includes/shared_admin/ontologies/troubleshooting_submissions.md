@@ -19,6 +19,41 @@ There are 4 main steps to troubleshoot submissions:
 Below we introduce the general knowledge first, including the operation of the Administration page,
 and then speak to the other steps you may need to pursue.
 
+## How a submission is processed
+
+Knowing the order of the steps helps to read the logs and the status of a submission. When a submission is created, the API puts it in a queue, in Redis. ncbo_cron takes the submissions from the queue and runs the steps below. Each step that succeeds adds a status to the submission (the labels of the Summary tab and the statuses of the Administration page); a step that fails has an error status of its own (`ERROR_RDF`, `ERROR_INDEXED`, and so on).
+
+```mermaid
+flowchart LR
+  accTitle: How a submission is processed
+  accDescr: A new submission is put in a queue in Redis. ncbo_cron takes it and downloads the file again if the submission has a pull URL and no file. The file is parsed into RDF, then the metadata, the missing labels, the obsolete classes and the reified definitions are processed. The terms, the properties and all the data are indexed, the metrics and the diff with the previous version are calculated, and the FOOPS!, OOPS! and WebVOWL results are generated. The result is sent by e-mail. If the submission was parsed, the older submissions are archived and the annotator is updated; if not, the log says that the parsing failed. In both cases the report of the Administration page is refreshed.
+
+  subgraph STEPS["Steps of the processing"]
+    direction TB
+    start["A submission is created, put in the queue (Redis) and taken by <b>ncbo_cron</b><br/><i>the file is downloaded again if needed</i>"] --> parse["<b>Parse</b> the file into RDF<br/><i>status RDF</i>"]
+    parse --> prepare["Extract the metadata, add the missing labels, mark the obsolete classes, resolve the reified definitions"]
+    prepare --> index["<b>Index</b> for search: terms, properties, all the data<br/><i>status INDEXED, INDEXED_PROPERTIES, INDEXED_ALL_DATA</i>"]
+    index --> metrics["Calculate the <b>metrics</b><br/><i>status METRICS</i>"]
+    metrics --> diff["<b>Diff</b> with the previous version<br/><i>status DIFF</i>"]
+    diff --> checks["FAIR score (<b>FOOPS!</b>), pitfalls (<b>OOPS!</b>) and <b>WebVOWL</b> data<br/><i>status FAIRNESS_FOOPS, PITFALLS_OOPS, VOWL</i>"]
+  end
+  subgraph AFTER["Afterwards"]
+    direction TB
+    mail["The result is sent by e-mail"] --> parsed{"Parsed?"}
+    parsed -- yes --> annot["Archive the older submissions, update the <b>annotator</b><br/><i>status ANNOTATOR</i>"]
+    parsed -- no --> failed["The log says that the parsing failed"]
+    annot --> report["Refresh the report of the Administration page"]
+    failed --> report
+  end
+  STEPS --> AFTER
+```
+
+- Without options, every step runs. The Administration page can run again the steps that failed (see below).
+- The steps after the parsing need a parsed submission: if the parsing fails, the submission is not indexed.
+- The FOOPS! and OOPS! steps are skipped for UMLS ontologies.
+
+The steps come from the code of `ontologies_linked_data` (`submission_processor.rb`) and `ncbo_cron` (`ontology_submission_parser.rb`).
+
 ## Using the Administration page
 
 ### Ontology Administration

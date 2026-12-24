@@ -5,7 +5,16 @@ The OntoPortal federation enables users to browse ontologies and search for clas
 
 Technically speaking, this federation is done “at the user interface level” as the backends and APIs of each portal are already the same. The federation architecture is rather simple, based on the project Ontology API Ruby Client which has been changed to query and aggregate the results from multiple backends (as illustrated). The user interfaces have been significantly changed to handle the results coming from different portals while helping users to understand what is going on and addressing performance issues.
 
-![OntoPortal UIs federation]({{site.figures_link}}/OntoPortal/federation/federation-architecture.png)
+```mermaid
+flowchart LR
+  accTitle: OntoPortal UIs federation
+  accDescr: The user interface of a portal calls its API client with Ruby code. The API client sends HTTP requests in parallel to the APIs of several portals, each with its own triple store, cache and index, and merges the JSON responses before giving them back to the user interface.
+
+  ui["<b>User interface</b><br/>of the portal"] -- "Ruby code" --> client(["<b>API client</b><br/>calls the APIs in parallel<br/>and merges the responses"])
+  client -- "HTTP request, JSON response" --> api1["<b>API of portal 1</b><br/>triple store, cache, index"]
+  client -- "HTTP request, JSON response" --> api2["<b>API of portal 2</b><br/>triple store, cache, index"]
+  client -- "HTTP request, JSON response" --> api3["<b>API of portal 3</b><br/>triple store, cache, index"]
+```
 
 ## Setup API keys
 
