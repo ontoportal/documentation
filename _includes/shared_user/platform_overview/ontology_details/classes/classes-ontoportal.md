@@ -44,7 +44,7 @@ Under **Raw data**, click to open all the properties of the class, as they are i
 
 #### Instances, Visualization and Graph
 
-- **Instances** (not for SKOS): the individuals of the class, with their number in the title of the sub-tab. The **Instances** tab of the ontology lists all of them.
+- **Instances** (not for SKOS): the individuals of the class, with their number in the title of the sub-tab. The [Instances](#instances) tab of the ontology lists all of them.
 - **Visualization**: the path from the class to the root, drawn by BioMixer, a tool that is embedded in the page. The buttons of its bar give a full-screen view and a screenshot, and **Take a Tour!** explains the tool.
 - **Graph**: the class and its ancestors, as boxes linked by arrows. The arrows are the *is-a* links (orange in the screenshot), and the other relationships have their own style. The acronym on a box is the ontology the class comes from. Click a box to highlight its path to the root, double-click to open the class, drag or scroll to move the graph, and scroll with **Ctrl** (**⌘** on a Mac) to zoom. A class at the top of the hierarchy has no ancestor to draw. A large graph asks before it is drawn. The buttons at the right zoom, fit the graph to the view, open it in a full window, open the display options, copy it as an image (PNG) or as a vector (SVG), and show the key and the shortcuts.
 
