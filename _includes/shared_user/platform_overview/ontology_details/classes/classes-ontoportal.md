@@ -6,7 +6,7 @@ The page has two parts. On the left, the classes, in three views that you choose
 
 If the ontology has several languages, the language button at the right of the tabs changes the language of the labels and of the definitions. See [Multilingual]({{ site.baseurl }}/user-guide/platform_overview/multilingual/{{ page.portal }}).
 
-#### Find a class
+### Find a class
 
 - **Hierarchy**: the classes are sorted by name. Click the arrow of a class to open its children, and its name to show it on the right. A small icon after a name marks a class that comes from another ontology: its URI is not in the namespace that the ontology declares in its metadata (*preferred namespace URI* and *URI regex pattern*).
 - **Show parent paths**: the button at the top right of the tree. A class can have several parents, and the tree shows only one path to the selected class. When the button is on, the tree shows all the paths, merged in one tree.
@@ -19,7 +19,7 @@ If the ontology has several languages, the language button at the right of the t
 
 ![The date view of AGROVOC: the concepts, grouped by month]({% include figure_url.html file="details_concepts_dates.png" %})
 
-#### Schemes and collections (SKOS)
+### Schemes and collections (SKOS)
 
 For a thesaurus, the **Filter** button next to **Jump to** opens two lists.
 
@@ -32,19 +32,19 @@ The **collection view** lists the concepts of one collection. Choose the collect
 
 ![The collection view: the concepts of the collection Land Governance Group]({% include figure_url.html file="details_concepts_collection.png" %})
 
-#### Details
+### Details
 
 The **Details** sub-tab gives the main properties of the class:
 
-- The **ID**, with three buttons: copy the URI of the class, copy its address in the portal, and check if the URI resolves. The check works as the one of the [Summary](#summary): a green check, a triangle or a cross.
+- The **ID**, with three buttons: copy the URI of the class, copy its address in the portal, and check if the URI resolves. The check works as the one of the [Summary]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/summary/{{ page.portal }}#summary): a green check, a triangle or a cross.
 - The **preferred name**, the **synonyms**, the **definitions** and, for an obsolete class, **Obsolete: true**. A long definition is cut, and **See more...** shows the whole text. When the ontology describes a definition as a resource of its own (with its source or its dates), a small icon after the definition opens this resource in a window.
 - For a SKOS concept, the collections it is a member of (**Member of**), its schemes (**In schemes**) and its **Type**. Click a collection or a scheme to see it.
 
 Under **Raw data**, click to open all the properties of the class, as they are in the ontology, and the classes they point to. The four icons at the bottom export the class in JSON-LD, RDF/XML, N-Triples and Turtle.
 
-#### Instances, Visualization and Graph
+### Instances, Visualization and Graph
 
-- **Instances** (not for SKOS): the individuals of the class, with their number in the title of the sub-tab. The [Instances](#instances) tab of the ontology lists all of them.
+- **Instances** (not for SKOS): the individuals of the class, with their number in the title of the sub-tab. The [Instances]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/properties_instances/{{ page.portal }}#instances) tab of the ontology lists all of them.
 - **Visualization**: the path from the class to the root, drawn by BioMixer, a tool that is embedded in the page. The buttons of its bar give a full-screen view and a screenshot, and **Take a Tour!** explains the tool.
 - **Graph**: the class and its ancestors, as boxes linked by arrows. The arrows are the *is-a* links (orange in the screenshot), and the other relationships have their own style. The acronym on a box is the ontology the class comes from. Click a box to highlight its path to the root, double-click to open the class, drag or scroll to move the graph, and scroll with **Ctrl** (**⌘** on a Mac) to zoom. A class at the top of the hierarchy has no ancestor to draw. A large graph asks before it is drawn. The buttons at the right zoom, fit the graph to the view, open it in a full window, open the display options, copy it as an image (PNG) or as a vector (SVG), and show the key and the shortcuts.
 
@@ -54,10 +54,10 @@ The display options choose to show only the *is-a* links, to simplify them (a di
 
 The **Graph** sub-tab is an option of the portal. An administrator turns it on with the feature **ENTITY_GRAPH** on the `/flipper` page of the portal, and it is off by default. AgroPortal has it on.
 
-#### Notes and Mappings
+### Notes and Mappings
 
-- **Notes**: the notes about the class. The number is in the title. See [Notes](#notes).
-- **Mappings**: the mappings of the class, with, for each one, the class it is mapped to (click it to open it in its ontology), the **ontology** and the **type**, which is the way the mapping was made (for example `SAME_URI`, `LOOM`, `CUI` or `REST`). The [Mappings]({{ site.baseurl }}/user-guide/platform_overview/tools/{{ page.portal }}#mappings) section of the Tools page describes these sources.
+- **Notes**: the notes about the class. The number is in the title. See [Notes]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/notes_mappings_widgets/{{ page.portal }}#notes).
+- **Mappings**: the mappings of the class, with, for each one, the class it is mapped to (click it to open it in its ontology), the **ontology** and the **type**, which is the way the mapping was made (for example `SAME_URI`, `LOOM`, `CUI` or `REST`). The [Mappings]({{ site.baseurl }}/user-guide/platform_overview/tools/mappings/{{ page.portal }}) section of the Tools page describes these sources.
 
 ![The mappings of a class]({% include figure_url.html file="details_class_mappings.png" %})
 

@@ -4,7 +4,7 @@ The Browse page lists the ontologies of the portal. Open it with **Browse** in t
 
 The line above the list, for example *Showing 256 of 330 from AgroPortal (256)*, gives the number of ontologies that match your choices, then the number of ontologies and views of the portal, retired ones included.
 
-#### The ontology cards
+### The ontology cards
 
 Each card shows:
 
@@ -14,7 +14,7 @@ Each card shows:
 - badges with the number of classes and of instances (concepts for a SKOS vocabulary). Click one to open the matching tab of the ontology. A badge is not shown when its number is zero;
 - chips: when the latest version was submitted and by whom, the year of the creation date (hover it to see the full date), the format (OWL, SKOS, OBO, UMLS or TDV5), and **Retired** or the name of the ontology of which this one is a view, when it applies.
 
-#### Find an ontology
+### Find an ontology
 
 - **Filter box**: type a part of an acronym, of a name or of a description. The list follows what you type. The acronym matches come first, then the name, then the description. While the box contains text, the list keeps this order and the sort menu has no effect.
 - **Formats**: keeps only the ontologies of one format: OBO, OWL, SKOS, UMLS or TDV5.
@@ -42,7 +42,7 @@ Each card shows:
 
 Several values of the same section add up: checking `AGRI` and `AG-ENG` lists the ontologies that have one or the other category. Values of different sections combine: the ontologies must match each section. The address of the page keeps the text, the format, the sort and the filters, so you can copy it to share or to come back to the same list.
 
-#### Submit an ontology
+### Submit an ontology
 
 **Submit ontology**, at the top left, opens the submission form. You need to be logged in, otherwise you are asked to log in first. See [Submit new {{ page.atoms }}]({{ site.baseurl }}/user-guide/lifecycle/submit/{{ page.portal }}).
 

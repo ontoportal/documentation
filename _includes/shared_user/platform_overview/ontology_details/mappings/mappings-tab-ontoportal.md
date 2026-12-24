@@ -1,4 +1,4 @@
-The **Mappings** tab shows the mappings of the ontology with the other ontologies of the portal. It works like the [Mappings]({{ site.baseurl }}/user-guide/platform_overview/tools/{{ page.portal }}#mappings) page of the portal, with this ontology already selected. The mappings of one class are in the **Mappings** sub-tab of this class: see [Classes](#classes).
+The **Mappings** tab shows the mappings of the ontology with the other ontologies of the portal. It works like the [Mappings]({{ site.baseurl }}/user-guide/platform_overview/tools/mappings/{{ page.portal }}) page of the portal, with this ontology already selected. The mappings of one class are in the **Mappings** sub-tab of this class: see [Classes]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/classes/{{ page.portal }}#classes).
 
 ![The Mappings tab: the table of ontologies and the bubbles]({% include figure_url.html file="details_ontology_mappings.png" %})
 

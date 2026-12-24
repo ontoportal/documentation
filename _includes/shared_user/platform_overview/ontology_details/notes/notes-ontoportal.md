@@ -1,4 +1,4 @@
-The **Notes** tab lists the notes of the ontology. A note is a comment or a proposal that a registered user writes about the ontology, or about one of its classes. The notes about a class are also in the **Notes** sub-tab of this class: see [Classes](#classes).
+The **Notes** tab lists the notes of the ontology. A note is a comment or a proposal that a registered user writes about the ontology, or about one of its classes. The notes about a class are also in the **Notes** sub-tab of this class: see [Classes]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/classes/{{ page.portal }}#classes).
 
 ![The Notes tab: the buttons, and the table of notes]({% include figure_url.html file="details_notes.png" %})
 
@@ -14,4 +14,4 @@ A **comment** has a subject and a text. A **proposal** asks the people in charge
 - **New relationship proposal**: the new target, the old target and the type of the relationship.
 - **Change property value proposal**: the ID of the property, the new value and the old value.
 
-To be notified when a note is added to the ontology, use **Watch** at the top of its page (see [Summary](#summary)). You can see and cancel your subscriptions in [My account]({{ site.baseurl }}/user-guide/platform_overview/my_account/{{ page.portal }}).
+To be notified when a note is added to the ontology, use **Watch** at the top of its page (see [Summary]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/summary/{{ page.portal }}#summary)). You can see and cancel your subscriptions in [My account]({{ site.baseurl }}/user-guide/platform_overview/my_account/{{ page.portal }}).

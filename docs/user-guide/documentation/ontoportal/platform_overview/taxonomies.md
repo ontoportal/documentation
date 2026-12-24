@@ -6,6 +6,7 @@ parent:  Platform overview
 grand_parent: User Guide
 permalink: user-guide/platform_overview/taxonomies/OntoPortal
 nav_order: 9
+audience: [consumer]
 ---
 
 {% include shared_user/platform_overview/taxonomies.md %}

@@ -1,19 +1,19 @@
-Open an ontology from [Browse]({{ site.baseurl }}/user-guide/platform_overview/tools/{{ page.portal }}#browse) or from the search box: its page opens on the **Summary** tab. The screenshots show AgroPortal.
+Open an ontology from [Browse]({{ site.baseurl }}/user-guide/platform_overview/tools/browse/{{ page.portal }}) or from the search box: its page opens on the **Summary** tab. The screenshots show AgroPortal.
 
 ![The top of the page of an ontology: the header, the tabs and the first cards of the Summary tab]({% include figure_url.html file="details_summary_top.png" %})
 
-#### Header
+### Header
 
 - The path: **Ontologies** > the acronym. For a view, the ontology it is a view of is added to the path, and for the administrators of an ontology, so is **My ontologies**.
 - The name and the acronym, with labels: the format of the ontology (OWL, SKOS, OBO...), *view* for a view, a lock for a private ontology, *retired* for a retired one, and **View license**. Point at the acronym to see the alternative names.
 - The date of the last submission.
 - On the right, the **{ }** button opens the ontology in the API (you need to be logged in), and **Watch** lets you follow the ontology and be notified of its updates. The number is the number of users who watch it. The administrators of an ontology also have the buttons to administrate it, to add a submission and to edit it.
 
-Under the header are the tabs. **Summary** is this page. The others (**Classes**, **Properties**, **Instances** and the rest) are described in [Menu](#menu), and they appear once the ontology has been processed.
+Under the header are the tabs. **Summary** is this page. The others (**Classes**, **Properties**, **Instances** and the rest) are described in [Menu]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/{{ page.portal }}#menu), and they appear once the ontology has been processed.
 
 The Summary has two columns: the general information, the metrics, the FAIR score, the relations and the submissions on the left, and the identifiers and the other metadata on the right. A card only shows the properties that have a value: to fill more of them, see the [metadata schema]({{ site.baseurl }}/user-guide/metadata_schema/{{ page.portal }}).
 
-#### General information
+### General information
 
 ![General information, identifiers and the other cards of the Summary tab]({% include figure_url.html file="details_summary_general.png" %})
 
@@ -26,7 +26,7 @@ The Summary has two columns: the general information, the metrics, the FAIR scor
 
 The window shows the metadata as a table (**CSV**), and in **XML**, **JSON** and **N3**. The button at the top right downloads the format that is displayed.
 
-#### Metrics
+### Metrics
 
 ![The Metrics and the FAIR score, with the visits and the views]({% include figure_url.html file="details_summary_metrics_fair.png" %})
 
@@ -43,7 +43,7 @@ The portal computes the metrics when a file is uploaded. The card gives the numb
 
 Some metrics only make sense for some formats: an OBO ontology has no individuals, for example. For more details, see [the ontology metrics](https://www.bioontology.org/wiki/Ontology_Metrics).
 
-#### FAIR score
+### FAIR score
 
 The portal assesses how well an ontology follows the FAIR principles (Findable, Accessible, Interoperable, Reusable) with two tools. The buttons above the card switch between them:
 
@@ -56,7 +56,7 @@ Each one gives the **total score**, as points and as a percentage. The radar cha
 
 ![The questions of the O'FAIRe assessment]({% include figure_url.html file="details_fair_questions.png" %})
 
-#### Ontology relations network
+### Ontology relations network
 
 This card is shown only when the ontology has relations in its metadata, for example `door:isAlignedTo`, `dct:hasPart` or `omv:useImports`.
 
@@ -64,7 +64,7 @@ This card is shown only when the ontology has relations in its metadata, for exa
 
 The ontology is at the center. The green nodes are ontologies of the portal and the blue ones are other resources, and each line is named after its relation. **Filter network** gives the relations that are shown: remove the ones that you do not need with the **x**. The arrows move the graph, **+** and **-** zoom (the mouse wheel does not), the button with four arrows pointing in fits the whole graph in the card, and the other one shows it in full screen.
 
-#### Submissions
+### Submissions
 
 ![The submissions of an ontology and the Download menu]({% include figure_url.html file="details_submissions.png" %})
 
@@ -75,7 +75,7 @@ The table lists the files that were submitted for the ontology, the five latest 
 - **Submitted**: the date of the submission.
 - **Actions**: the **Download** menu gives the file in its format (SKOS, OWL, OBO, CSV, RDF/XML...), the **DIFF** with the previous version, and the **Metadata** of that submission, in the same window as **Export all metadata**. The administrators of the ontology can also edit or delete a submission here.
 
-#### Identifiers and other metadata
+### Identifiers and other metadata
 
 On the right, the first card can show an image of the ontology, which you can enlarge. Then:
 
@@ -86,10 +86,10 @@ On the right, the first card can show an image of the ontology, which you can en
 
 The **projects** card lists the projects that use the ontology, with a link to each one. Logged in users can create new projects. A project page has a short description and a link to the homepage of the project.
 
-#### Visits
+### Visits
 
 The **Visits** card is a graph of the number of visits to the ontology in each of the last 13 months. The arrow next to the title downloads the data as a CSV file.
 
-#### Views
+### Views
 
 **Views of** lists the views of the ontology, with a description. A view is a part of a larger ontology, built for specific applications or users: it lets you extract a subset of a large resource, use only a part of it, and make it interoperable with an application. Each view has its own page. The **+** button creates a new view.
