@@ -60,7 +60,8 @@ layout: table_wrappers
     {% endif %}
   </div>
 
-  {% if site.mermaid %}
+  {%- comment -%} OntoPortal: Mermaid is loaded only by the pages that have a diagram {%- endcomment -%}
+  {% if site.mermaid and content contains 'language-mermaid' %}
     {% include components/mermaid.html %}
   {% endif %}
 </body>
