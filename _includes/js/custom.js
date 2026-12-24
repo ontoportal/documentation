@@ -177,3 +177,61 @@
     });
   });
 })();
+
+// OntoPortal: the table of contents ("On this page"). On wide screens it is a
+// column on the right (see custom.scss): it is kept open, and the link of the
+// section being read is marked with aria-current.
+(function () {
+  var WIDE = '(min-width: 84rem)';
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var nav = document.querySelector('.page-toc');
+    if (!nav || !window.matchMedia) { return; }
+    var details = nav.querySelector('details');
+    var wide = window.matchMedia(WIDE);
+    var openByDefault = details.open;
+
+    var entries = [];
+    nav.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      var heading = document.getElementById(decodeURIComponent(link.getAttribute('href').slice(1)));
+      if (heading) { entries.push({ heading: heading, link: link }); }
+    });
+
+    function current() {
+      var line = window.innerHeight * 0.25; // a heading counts as read once it is above this line
+      var found = entries[0];
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].heading.getBoundingClientRect().top <= line) { found = entries[i]; } else { break; }
+      }
+      return found;
+    }
+
+    function mark() {
+      entries.forEach(function (entry) { entry.link.removeAttribute('aria-current'); });
+      if (!wide.matches || !entries.length) { return; }
+      var entry = current();
+      entry.link.setAttribute('aria-current', 'location');
+      // keep the link visible in a column that scrolls by itself
+      var top = entry.link.offsetTop;
+      if (top < details.scrollTop || top > details.scrollTop + details.clientHeight - 40) {
+        details.scrollTop = Math.max(0, top - 40);
+      }
+    }
+
+    function layout() {
+      details.open = wide.matches ? true : openByDefault;
+      mark();
+    }
+
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (wide.matches && !ticking) {
+        ticking = true;
+        window.requestAnimationFrame(function () { ticking = false; mark(); });
+      }
+    }, { passive: true });
+    window.addEventListener('hashchange', mark);
+    if (wide.addEventListener) { wide.addEventListener('change', layout); } else { wide.addListener(layout); }
+    layout();
+  });
+})();

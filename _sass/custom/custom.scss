@@ -268,6 +268,74 @@ html.lightbox-open {
   }
 }
 
+// Wide screens (sidebar 16.5rem + content 50rem + this column): the table of
+// contents leaves the page body for a column on the right of the content, and
+// stays in view while the page scrolls. `.main` is the positioned parent.
+// The Sass of GitHub Pages does not read the range notation (width >= 84rem)
+// stylelint-disable-next-line media-feature-range-notation
+@media (min-width: 84rem) {
+  .page-toc {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 100%;
+    width: 15rem;
+    padding: 0 0 0 $sp-4;
+    margin: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+
+    details {
+      position: sticky;
+      top: $sp-4;
+      max-height: calc(100vh - #{$sp-4 * 2});
+      padding-left: $sp-3;
+      overflow-y: auto;
+      border-left: 2px solid $grey-lt-100;
+    }
+
+    // always open in the column: the heading is a label, not a button
+    summary {
+      font-size: $font-size-2;
+      font-weight: 600;
+      color: $grey-dk-000;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      pointer-events: none;
+      list-style: none;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+    }
+
+    .page-toc-count {
+      display: none;
+    }
+
+    ul.page-toc-columns {
+      column-count: 1;
+    }
+
+    li {
+      margin: $sp-2 0;
+    }
+
+    // the section being read (set by _includes/js/custom.js)
+    a[aria-current] {
+      font-weight: 600;
+      color: $grey-dk-300;
+    }
+  }
+}
+
+@media print {
+  .page-toc {
+    display: none;
+  }
+}
+
 // Floating "Back to top" button (_includes/js/custom.js), shown after scrolling down
 .back-to-top-button {
   position: fixed;
