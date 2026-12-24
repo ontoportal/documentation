@@ -1,0 +1,34 @@
+{%- comment -%}
+  OntoPortal: "On this page" table of contents, built from the h2 and h3 headings
+  of the page (include.html is the rendered page content).
+  Off for a page with `page_toc: false` in its front matter, or for the site with
+  `page_toc: false` in _config.yml. A page needs at least 4 headings to get one.
+{%- endcomment -%}
+{%- if site.page_toc != false and page.page_toc != false -%}
+  {%- assign toc_parts = include.html | split: '<h' -%}
+  {%- assign toc_count = 0 -%}
+  {%- capture toc_items -%}
+    {%- for toc_part in toc_parts offset: 1 -%}
+      {%- assign toc_level = toc_part | slice: 0, 1 -%}
+      {%- if toc_level == '2' or toc_level == '3' -%}
+        {%- assign toc_head = toc_part | split: '</h' | first -%}
+        {%- if toc_head contains ' id="' -%}
+          {%- assign toc_id = toc_head | split: ' id="' | last | split: '"' | first -%}
+          {%- assign toc_text = toc_head | split: '>' | slice: 1, 50 | join: '>' | strip_html | strip -%}
+          {%- if toc_text != '' -%}
+            {%- assign toc_count = toc_count | plus: 1 -%}
+            <li class="page-toc-l{{ toc_level }}"><a href="#{{ toc_id }}">{{ toc_text }}</a></li>
+          {%- endif -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- if toc_count >= 4 -%}
+<nav class="page-toc" aria-label="On this page">
+  <details{% if toc_count <= 10 %} open{% endif %}>
+    <summary>On this page <span class="page-toc-count">({{ toc_count }})</span></summary>
+    <ul{% if toc_count > 8 %} class="page-toc-columns"{% endif %}>{{ toc_items }}</ul>
+  </details>
+</nav>
+  {%- endif -%}
+{%- endif -%}
