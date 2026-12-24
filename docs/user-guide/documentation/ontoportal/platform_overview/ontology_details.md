@@ -33,6 +33,14 @@ The tabs under the header give access to the content of the ontology. They depen
 ### Schemes and collections
 {% include shared_user/platform_overview/ontology_details/schemes_collections/schemes-collections-ontoportal.md %}
 
-{% include shared_user/platform_overview/ontology_details/menu/menu_notes.md  %}
-{% include shared_user/platform_overview/ontology_details/menu/menu_mappings.md  %}
-{% include shared_user/platform_overview/ontology_details/menu/menu_widgets.md  %}
+### Notes
+{% include shared_user/platform_overview/ontology_details/notes/notes-ontoportal.md %}
+
+### Mappings
+{% include shared_user/platform_overview/ontology_details/mappings/mappings-tab-ontoportal.md %}
+
+### Widgets
+{% include shared_user/platform_overview/ontology_details/widgets/widgets-ontoportal.md %}
+
+### WebVOWL and SPARQL
+{% include shared_user/platform_overview/ontology_details/webvowl_sparql/webvowl-sparql-ontoportal.md %}
