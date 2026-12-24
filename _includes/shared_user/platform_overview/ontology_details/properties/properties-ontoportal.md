@@ -1,4 +1,4 @@
-The **Properties** tab lists the properties of the ontology: the object properties, the datatype properties and the annotation properties. It works like the [Classes](#classes) tab, with one view only. When the ontology has no property, the tab says so.
+The **Properties** tab lists the properties of the ontology: the object properties, the datatype properties and the annotation properties. It works like the [Classes]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/classes/{{ page.portal }}#classes) tab, with one view only. When the ontology has no property, the tab says so.
 
 ![The Properties tab: the list of properties on the left, the selected property on the right]({% include figure_url.html file="details_properties.png" %})
 

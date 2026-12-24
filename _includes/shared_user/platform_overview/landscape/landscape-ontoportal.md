@@ -35,7 +35,7 @@ Three more charts: the **Representation language** (OWL, SKOS, UMLS, OBO or Crop
 
 ### Activity on the portal
 
-Two other word clouds show who and what is active on the portal. **Most active user accounts** are the accounts that published notes, reviews and projects, and **Most active ontologies** are the ontologies with the most notes, reviews and projects. Point at a word to see the numbers. See [Notes]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/{{ page.portal }}#notes) for the notes.
+Two other word clouds show who and what is active on the portal. **Most active user accounts** are the accounts that published notes, reviews and projects, and **Most active ontologies** are the ontologies with the most notes, reviews and projects. Point at a word to see the numbers. See [Notes]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/notes_mappings_widgets/{{ page.portal }}#notes) for the notes.
 
 ### Ontology relations network
 
@@ -49,7 +49,7 @@ All the relations are drawn at first. Uncheck the ones you do not need in the li
 
 ![Landscape: the O'FAIRe scores of the ontologies]({% include figure_url.html file="landscape_fair.png" %})
 
-This block shows the FAIR scores of the ontologies, computed by the O'FAIRe method from the metadata of each ontology (see the [FAIR score]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/{{ page.portal }}#fair-score) section of the details page). It is shown when the FAIRness service of the portal is on.
+This block shows the FAIR scores of the ontologies, computed by the O'FAIRe method from the metadata of each ontology (see the [FAIR score]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/summary/{{ page.portal }}#fair-score) section of the details page). It is shown when the FAIRness service of the portal is on.
 
 - The badges at the top give the **Average**, **Min**, **Max** and **Median** scores, as points and as a percentage.
 - By default the scores are those of all the ontologies. Type the name of an ontology in the box to choose one or several, or use **Ontologies advanced selection** to choose them by category, group, format, language, formality level or type. **Clear selection** goes back to all the ontologies. The **i** icon recalls the method, and the **{ }** button gives the result in the API.
@@ -59,4 +59,4 @@ The scores of one ontology, with the questions and what to fill to improve them,
 
 ### Average metrics
 
-The last table gives the average of the metrics of the ontologies: number of classes, individuals and properties, maximum depth, maximum and average number of children, classes with one child, classes with more than 25 children, classes with no definition, and number of axioms. See the [Metrics]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/{{ page.portal }}#metrics) of the details page for what each one means.
+The last table gives the average of the metrics of the ontologies: number of classes, individuals and properties, maximum depth, maximum and average number of children, classes with one child, classes with more than 25 children, classes with no definition, and number of axioms. See the [Metrics]({{ site.baseurl }}/user-guide/platform_overview/ontology_details/summary/{{ page.portal }}#metrics) of the details page for what each one means.

@@ -2,7 +2,7 @@ The Recommender suggests the ontologies that best fit a text or a list of keywor
 
 ![The Recommender page: the text, the options and the weights]({% include figure_url.html file="recommender_form.png" %})
 
-#### Ask for a recommendation
+### Ask for a recommendation
 
 Type or paste a text of up to 9,678 characters, or click **Insert sample text**, then **Get recommendations**. The options are:
 
@@ -13,14 +13,14 @@ Type or paste a text of up to 9,678 characters, or click **Insert sample text**,
 
 | Score | Weight | What it measures |
 |---|---|---|
-| Coverage | 0.55 | How much of the input the ontology covers. The Recommender calls the [Annotator]({{ site.baseurl }}/user-guide/platform_overview/tools/{{ page.portal }}#annotator) on the input and counts the annotations. |
+| Coverage | 0.55 | How much of the input the ontology covers. The Recommender calls the [Annotator]({{ site.baseurl }}/user-guide/platform_overview/tools/annotator/{{ page.portal }}) on the input and counts the annotations. |
 | Acceptance | 0.15 | How well known and trusted the ontology is. |
 | Knowledge detail | 0.15 | How detailed the ontology is for the input, from the definitions, synonyms and properties of the classes that cover it. |
 | Specialization | 0.15 | How specialized the ontology is for the domain of the input. It uses the number and the type of the annotations and the position of the annotated classes in the hierarchy. |
 
 Move the sliders to change the weights, and use **Select ontologies** to rank only some ontologies.
 
-#### The results
+### The results
 
 ![The results of the Recommender: one row per ontology with its scores]({% include figure_url.html file="recommender_results.png" %})
 

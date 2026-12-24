@@ -26,8 +26,8 @@ The **Agents** section comes after the content, followed by the links to the ful
 
 Below the suggestions, links repeat your text to continue on another page:
 
-- **Search ontology content**: all the matching classes and concepts, on the [Search page]({{ site.baseurl }}/user-guide/platform_overview/tools/{{ page.portal }}#search), with its advanced options;
-- **Browse all ontologies**: the list of ontologies filtered with your text, on the [Browse page]({{ site.baseurl }}/user-guide/platform_overview/tools/{{ page.portal }}#browse);
+- **Search ontology content**: all the matching classes and concepts, on the [Search page]({{ site.baseurl }}/user-guide/platform_overview/tools/search/{{ page.portal }}), with its advanced options;
+- **Browse all ontologies**: the list of ontologies filtered with your text, on the [Browse page]({{ site.baseurl }}/user-guide/platform_overview/tools/browse/{{ page.portal }});
 - **Browse all agents**: the list of agents, where agents are enabled.
 
 ### Tips

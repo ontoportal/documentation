@@ -2,13 +2,13 @@ The Search page looks for a term in all the ontologies of the portal at once. Ty
 
 ![Results of a search for plant height: the first result with its buttons and the other results of its ontology]({% include figure_url.html file="search_page.png" %})
 
-#### What to type
+### What to type
 
 - One or several words, in lower or upper case. The search finds whole words: `whea` finds nothing, and `whea*` finds `wheat`.
 - A full URI, to find the class that has it.
 - The search looks in the names of the classes and in their synonyms, in every language. The **Property values** option adds the values of the other properties.
 
-#### The results
+### The results
 
 The line above the results, for example *Match in 38 ontologies from AgroPortal (38)*, gives the number of ontologies that have a match, and the time of the search. The page shows the 150 best matching classes, grouped by ontology.
 
@@ -23,7 +23,7 @@ Each result has:
 
 **API JSON**, above the results, opens the same search in the REST API. You need to be logged in.
 
-#### Options
+### Options
 
 **Show options** opens the options. The ones you choose are ticked, and the address of the page keeps your text and your choices, so you can copy it to share a search.
 
