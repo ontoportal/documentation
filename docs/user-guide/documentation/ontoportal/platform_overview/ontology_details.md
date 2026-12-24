@@ -24,7 +24,15 @@ The tabs under the header give access to the content of the ontology. They depen
 ### Classes
 {% include shared_user/platform_overview/ontology_details/classes/classes-ontoportal.md %}
 
-{% include shared_user/platform_overview/ontology_details/menu/menu_properties.md  %}
+### Properties
+{% include shared_user/platform_overview/ontology_details/properties/properties-ontoportal.md %}
+
+### Instances
+{% include shared_user/platform_overview/ontology_details/instances/instances-ontoportal.md %}
+
+### Schemes and collections
+{% include shared_user/platform_overview/ontology_details/schemes_collections/schemes-collections-ontoportal.md %}
+
 {% include shared_user/platform_overview/ontology_details/menu/menu_notes.md  %}
 {% include shared_user/platform_overview/ontology_details/menu/menu_mappings.md  %}
 {% include shared_user/platform_overview/ontology_details/menu/menu_widgets.md  %}
