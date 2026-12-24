@@ -1,5 +1,7 @@
 ### WebVOWL
 
+<span class="label label-new">New in 3.7</span>
+
 The **WebVOWL** tab draws the ontology as a graph, with [WebVOWL](http://vowl.visualdataweb.org/webvowl.html), a tool that uses the VOWL notation. The classes are the circles and the properties are the arrows between them. The portal builds the data when it processes a submission of an ontology. The tab is there when the WebVOWL feature is on in the portal (`WEBVOWL` on the `/flipper` page, on by default) and the submission was processed for it.
 
 ![The WebVOWL tab: the graph of the ontology, and its information on the right]({% include figure_url.html file="details_webvowl.png" %})

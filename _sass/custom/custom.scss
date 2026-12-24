@@ -3,6 +3,13 @@ $pink-100: #f967f1;
 $pink-200: #e94ee1;
 $pink-300: #dd2cd4;
 
+// Dark mode (assets/css/just-the-docs-dark.scss): the colors that need another value on a dark page
+$ontoportal-tint: if($color-scheme == dark, #1b3a36, $ontoportal-tint);
+$portal-line-color: if($color-scheme == dark, $border-color, #e7e7e7);
+$bioportal-color: if($color-scheme == dark, #7fa6d8, $bioportal-color);
+$ecoportal-color: if($color-scheme == dark, #6fb0ee, $ecoportal-color);
+$earthportal-color: if($color-scheme == dark, #8aa0f5, $earthportal-color);
+
 @import "../documentation_nav";
 
 // OntoPortal main menu
@@ -318,7 +325,7 @@ html.lightbox-open {
     ul.page-toc-columns {
       column-count: 1;
       margin-top: $sp-2;
-      border-left: 2px solid $grey-lt-100;
+      border-left: 2px solid $border-color;
     }
 
     li {
@@ -372,7 +379,7 @@ html.lightbox-open {
   padding: 0;
   color: $white;
   cursor: pointer;
-  background: $link-color;
+  background: $ontoportal-button;
   border: 2px solid $white;
   border-radius: 50%;
   box-shadow: 0 2px 8px transparentize(#000, 0.7);
@@ -417,4 +424,118 @@ html.lightbox-open {
 // The page top receives the focus after the Back to top button, without an outline
 #top:focus {
   outline: none;
+}
+
+// Dark mode button (_includes/scheme_toggle.html, _includes/js/custom.js): in the header on large
+// screens, in the top bar of the menu on small ones
+.scheme-toggle {
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  color: $body-text-color;
+  cursor: pointer;
+  background: none;
+  border: 1px solid $border-color;
+  border-radius: 50%;
+
+  svg {
+    width: 1.15rem;
+    height: 1.15rem;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .scheme-icon-sun {
+    display: none;
+  }
+
+  &:hover {
+    background-color: $ontoportal-tint;
+  }
+
+  &:focus-visible {
+    outline: 3px solid $link-color;
+    outline-offset: 2px;
+  }
+
+  @media print {
+    display: none !important;
+  }
+}
+
+.scheme-toggle-header {
+  display: none;
+
+  @include mq(md) {
+    display: flex;
+    margin: auto $gutter-spacing auto $sp-2;
+  }
+}
+
+.scheme-toggle-top {
+  display: flex;
+  margin-right: $sp-1;
+
+  @include mq(md) {
+    display: none;
+  }
+}
+
+html[data-scheme="dark"] .scheme-toggle {
+  .scheme-icon-moon {
+    display: none;
+  }
+
+  .scheme-icon-sun {
+    display: block;
+  }
+}
+
+// Screenshots are light: a little less bright on a dark page (the pop-up shows them as they are)
+@if $color-scheme == dark {
+  .main-content img {
+    filter: brightness(0.9);
+  }
+}
+
+// Folded block: <details class="fold" markdown="1"><summary>Title</summary> ... </details>
+details.fold {
+  margin: $sp-4 0;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+
+  > summary {
+    padding: $sp-2 $sp-3;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  &[open] > summary {
+    border-bottom: 1px solid $border-color;
+  }
+
+  > *:not(summary) {
+    margin-right: $sp-3;
+    margin-left: $sp-3;
+  }
+
+  > *:last-child {
+    margin-bottom: $sp-3;
+  }
+
+  > summary + * {
+    margin-top: $sp-3;
+  }
+}
+
+// "New in 3.x" label next to a feature; the teal keeps white text readable (5.3:1)
+.label.label-new {
+  color: $white;
+  background-color: $ontoportal-button;
 }

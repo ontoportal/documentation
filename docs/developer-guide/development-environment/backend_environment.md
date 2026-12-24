@@ -91,6 +91,9 @@ cp config/environments/config.rb.sample config/environments/development.rb
 
 Copy the content bellow in the `config/environments/development.rb`
 
+<details class="fold" markdown="1">
+<summary>Show the content of development.rb (about 150 lines)</summary>
+
 ```ruby 
 $HOSTNAME = $UI_HOSTNAME = "ontoportal.local"
 $REST_HOSTNAME = "localhost"
@@ -240,6 +243,8 @@ rescue NameError
   puts '(CNFG) >> NcboCron not available, cannot load config'
 end
 ```
+
+</details>
 
 ### Install dependencies
 
