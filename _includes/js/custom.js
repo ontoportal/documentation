@@ -138,3 +138,42 @@
     document.querySelectorAll('.main-content img').forEach(prepare);
   });
 })();
+
+// OntoPortal: floating "Back to top" button, shown once the reader has scrolled
+// down. The "Back to top" link of the footer stays for the browsers without JS.
+(function () {
+  var SHOW_AFTER = 600; // px scrolled before the button appears
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var top = document.getElementById('top');
+    if (!top) { return; }
+
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'back-to-top-button';
+    button.setAttribute('aria-label', 'Back to top');
+    button.title = 'Back to top';
+    button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+    document.body.appendChild(button);
+
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var show = (window.pageYOffset || document.documentElement.scrollTop) > SHOW_AFTER;
+      button.classList.toggle('is-visible', show);
+      button.tabIndex = show ? 0 : -1;
+    }
+    update();
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+    }, { passive: true });
+
+    button.addEventListener('click', function () {
+      var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+      // keep the keyboard position at the top of the page
+      top.setAttribute('tabindex', '-1');
+      top.focus({ preventScroll: true });
+    });
+  });
+})();
