@@ -2,15 +2,15 @@ The Annotator finds the words of a text that match classes of the ontologies, an
 
 ![The Annotator page: the text, the options and the advanced options]({% include figure_url.html file="annotator_form.png" %})
 
-#### Annotate a text
+### Annotate a text
 
 Type or paste a text of up to 5,000 characters, or click **Insert sample text**, then **Get annotations**. The punctuation and the other special characters are removed from the text before it is annotated.
 
-By default the text is compared with all the ontologies of the portal. Under **Select ontologies**, choose the ones you want, with the list or with **Ontologies advanced selection** (see [Search]({{ site.baseurl }}/user-guide/platform_overview/tools/{{ page.portal }}#search)).
+By default the text is compared with all the ontologies of the portal. Under **Select ontologies**, choose the ones you want, with the list or with **Ontologies advanced selection** (see [Search]({{ site.baseurl }}/user-guide/platform_overview/tools/search/{{ page.portal }})).
 
 The address of the page keeps the text and the options, so you can copy it to share an annotation.
 
-#### Options
+### Options
 
 | Option | Effect |
 |---|---|
@@ -31,7 +31,7 @@ The address of the page keeps the text and the options, so you can copy it to sh
 | FastContext | Adds the columns Negation, Experiencer, Temporality and Certainty, which describe the context of each match. |
 | Lemmatize | Matches the words of the text in their base form. |
 
-#### The results
+### The results
 
 ![The results of the Annotator: classes, ontologies and the matching words of the text]({% include figure_url.html file="annotator_results.png" %})
 
@@ -43,4 +43,4 @@ The address of the page keeps the text and the options, so you can copy it to sh
 
 Click the title of a column to sort the table. The buttons under the table give the same annotations as **JSON** and **RDF** (you need to be logged in), the reference to **Cite** the Annotator and the **Annotator API documentation**.
 
-To use the Annotator from a program, see the API documentation. The Recommender can start from the same text, see [Recommender]({{ site.baseurl }}/user-guide/platform_overview/tools/{{ page.portal }}#recommender).
+To use the Annotator from a program, see the API documentation. The Recommender can start from the same text, see [Recommender]({{ site.baseurl }}/user-guide/platform_overview/tools/recommender/{{ page.portal }}).

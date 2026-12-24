@@ -4,7 +4,7 @@ A mapping links two classes of different ontologies that describe the same thing
 
 The page has three tabs: **Bubbles view**, **Table view** and **Upload mappings**.
 
-#### Bubbles view
+### Bubbles view
 
 Each bubble is an ontology. Its size is the total number of its mappings with all the other ontologies, and the biggest bubbles show their acronym and this number. Point at a bubble to see its acronym and number, and use the **+** and **-** buttons under the bubbles to zoom. Point at the **i** icon under them for the legend.
 
@@ -16,7 +16,7 @@ Each bubble is an ontology. Its size is the total number of its mappings with al
 
 The list has one row per mapping, with the class of each ontology and its **Source** (see the sources below). It shows 50 mappings per page, and the page numbers are above the table. The name of a class opens the class in its ontology, in a new tab. The round **{ }** button opens the same list in the API.
 
-#### Table view
+### Table view
 
 ![The Table view: the ontologies that have mappings with the selected one]({% include figure_url.html file="mappings_table.png" %})
 
@@ -24,7 +24,7 @@ Choose an ontology under **Ontology**. The list gives each ontology with its num
 
 The table below gives the other ontologies and the number of mappings they have with the chosen one. Type in the box to filter the ontologies by name, and click the title of a column to sort. The name of an ontology opens the same list of mappings as in the Bubbles view.
 
-#### Upload mappings
+### Upload mappings
 
 ![The Upload mappings tab: the example of a valid file and the box to drop a file]({% include figure_url.html file="mappings_upload.png" %})
 
