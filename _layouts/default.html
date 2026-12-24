@@ -29,11 +29,24 @@ layout: table_wrappers
           {% if page.display_ontoportal_icons == true %}
             {% include documentation_nav.html %}
           {% endif %}
-          {% if site.heading_anchors != false %}
+          {%- capture page_body -%}
+          {%- if site.heading_anchors != false -%}
             {% include vendor/anchor_headings.html html=content beforeHeading="true" anchorBody="<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><use xlink:href=\"#svg-link\"></use></svg>" anchorClass="anchor-heading" anchorAttrs="aria-labelledby=\"%html_id%\"" %}
-          {% else %}
+          {%- else -%}
             {{ content }}
-          {% endif %}
+          {%- endif -%}
+          {%- endcapture -%}
+          {%- capture page_toc -%}{% include page_toc.html html=content %}{%- endcapture -%}
+          {%- comment -%} The table of contents goes after the title (h1) of the page when it has one {%- endcomment -%}
+          {%- if page_toc contains 'page-toc' and page_body contains '</h1>' -%}
+            {%- assign body_head = page_body | split: '</h1>' | first -%}
+            {{ body_head }}</h1>
+            {{ page_toc }}
+            {{ page_body | remove_first: body_head | remove_first: '</h1>' }}
+          {%- else -%}
+            {{ page_toc }}
+            {{ page_body }}
+          {%- endif -%}
 
           {% if page.has_toc != false %}
             {% include components/children_nav.html %}
