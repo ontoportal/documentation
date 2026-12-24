@@ -1,5 +1,7 @@
 ## MCP server
 
+<span class="label label-new">New in 3.7</span>
+
 The MCP server lets an AI assistant answer questions about the content of the portal. MCP, the Model Context Protocol, is a standard way for an assistant to call tools on a server. Here, the server gives the assistant read-only access to the SPARQL endpoint of the portal: the assistant writes the queries itself and answers from the live data, not from what it remembers. The page of the portal explains it and gives what you need to connect. It is public, no login is needed. Open it from **Explore** > **MCP Server**. Its address is `/mcp`. The screenshots show AgroPortal.
 
 ![The MCP server page: the approach on the left, the server URL and the set-up on the right]({% include figure_url.html file="mcp_page.png" %})

@@ -15,9 +15,39 @@
   <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 
   {%- comment -%} OntoPortal: ?v=<build time> so that browsers load the new files after each publication {%- endcomment %}
-  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}?v={{ site.time | date: '%s' }}" id="jtd-main-stylesheet">
 
   <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-head-nav.css' | relative_url }}?v={{ site.time | date: '%s' }}" id="jtd-head-nav-stylesheet">
+
+  {%- comment -%}
+    OntoPortal: dark mode. The reader's choice (button in the header, kept in the browser)
+    or else the setting of the system. The dark stylesheet replaces the light one before
+    the page is drawn; printing always uses the light one. The same code is in
+    _includes/js/custom.js for the button.
+  {%- endcomment %}
+  <script>
+    (function () {
+      var scheme = null;
+      try { scheme = localStorage.getItem('ontoportal-docs-scheme'); } catch (e) {}
+      if (scheme !== 'dark' && scheme !== 'light') {
+        scheme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      var root = document.documentElement;
+      root.setAttribute('data-scheme', scheme);
+      root.style.colorScheme = scheme;
+      if (scheme === 'dark') {
+        var main = document.getElementById('jtd-main-stylesheet');
+        main.href = main.href.replace('just-the-docs-default.css', 'just-the-docs-dark.css');
+        var print = document.createElement('link');
+        print.rel = 'stylesheet';
+        print.media = 'print';
+        print.id = 'jtd-print-stylesheet';
+        print.href = main.href.replace('just-the-docs-dark.css', 'just-the-docs-default.css');
+        main.parentNode.insertBefore(print, main.nextSibling);
+        document.getElementById('jtd-head-nav-stylesheet').disabled = true;
+      }
+    })();
+  </script>
 
   <style id="jtd-nav-activation">
   {% include css/activation.scss.liquid %}

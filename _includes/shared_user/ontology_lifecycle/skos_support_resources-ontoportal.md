@@ -22,6 +22,8 @@ AGROVOC is published this way.
 
 #### Reified definitions
 
+<span class="label label-new">New in 3.6</span>
+
 Some thesauri, such as the INRAE thesaurus, do not give the definition of a concept as a text. They give a node, which holds the text and information about it, such as its source:
 
 ```
