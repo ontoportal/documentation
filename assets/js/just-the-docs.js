@@ -174,9 +174,13 @@ function searchLoaded(index, docs) {
       hideSearch();
     } else {
       showSearch();
-      // scroll search input into view, workaround for iOS Safari
-      window.scroll(0, -1);
-      setTimeout(function(){ window.scroll(0, 0); }, 0);
+      // OntoPortal: from md the top bar is sticky and the search opens anywhere on the page, so only
+      // the small screens (where the search is at the top of the menu) go back to the top
+      if (!window.matchMedia('(min-width: 50rem)').matches) {
+        // scroll search input into view, workaround for iOS Safari
+        window.scroll(0, -1);
+        setTimeout(function(){ window.scroll(0, 0); }, 0);
+      }
     }
     if (input === currentInput) {
       return;

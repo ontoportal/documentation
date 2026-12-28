@@ -25,6 +25,31 @@ $earthportal-color: if($color-scheme == dark, #8aa0f5, $earthportal-color);
   color: $link-color;
 }
 
+// The top bar (search, colour scheme button, GitHub link) stays in view while the page scrolls.
+// It keeps the background of the page (the dark one in the dark scheme), so the text does not show
+// through. z-index 2: the search overlay is 1 and the search field 2, so the bar must be at least 2
+// or the overlay would dim it. Only from md: on a small screen the search is inside the open menu.
+// The targets of anchors (table of contents, links to a section) stop below the bar (see below).
+@include mq(md) {
+  .side-bar + .main .main-header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+  }
+
+  // On the targets, not on the page (scroll-padding-top on html made the browser scroll the page up
+  // at each key typed in the search field, which sits in the bar).
+  .main-content [id] {
+    scroll-margin-top: $header-height + $sp-3;
+  }
+
+  // The search can now be opened anywhere on the page: the page stays where it is behind the
+  // overlay (the theme takes .main out of the flow, which sent the reader back to the top).
+  .search-active .main {
+    position: relative;
+  }
+}
+
 // First-level sections: bold, separated by a line
 .site-nav > .nav-list:first-child > .nav-list-item {
   > .nav-list-link {
