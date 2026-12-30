@@ -50,6 +50,23 @@ $earthportal-color: if($color-scheme == dark, #8aa0f5, $earthportal-color);
   }
 }
 
+// Search results: the title on one line and the extracts under it. The theme puts them in two
+// columns (40% / 60%), which is cramped in a panel of this width and cuts the extracts into pieces.
+.search-result-title {
+  display: block;
+  width: auto;
+  padding-bottom: $sp-1;
+}
+
+.search-result-previews {
+  display: block;
+  width: auto;
+  padding-top: 0;
+  padding-left: 0;
+  margin-left: #{$sp-4 + $sp-2};
+  border-left: 0;
+}
+
 // First-level sections: bold, separated by a line
 .site-nav > .nav-list:first-child > .nav-list-item {
   > .nav-list-link {
