@@ -15,7 +15,7 @@ When the images are pinned to a release (`API_TAG`, `NCBO_CRON_TAG`, `UI_TAG` in
 
 `--no-provision` keeps the data and skips provisioning (default account and starter ontology), which is only meant for a new portal.
 
-Read the release notes before changing tags: some releases need a migration step on the data.
+Read the [upgrade notes]({{site.baseurl}}/administration-guide/general/upgrade_notes) and the release notes before changing tags: some releases need a migration step on the data.
 
 ## `master` images
 
