@@ -25,72 +25,28 @@ For instance, if AgroPortal wants to consume content from EcoPortal, EarthPortal
 By convention: 
 - The name of the account shall be the name of the querying portal in small letters.
 - The email of the account shall allow to reach out to the administrator of the querying portal.
-- The APIkey of this user must be used in the UI and API settings (see below).
+- The APIkey of this user must be used in the Federated portals panel of the web interface and in the API settings (see below).
 - The APIkey of this user must be used for the pull locations for duplicates (see below).
 
 ## Setup the UI
-In the configuration file `config/bioportal_config_appliance.rb`, add or update the `$PORTALS_INSTANCES` variable: all items with an `apikey` will be federated with.
-```ruby 
-$PORTALS_INSTANCES = [
-  {
-    name: 'AgroPortal',
-    ui: 'https://agroportal.lirmm.fr/',
-    color: '#3CB371',
-    api: 'https://data.agroportal.lirmm.fr',
-    apikey: 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
-    'light-color': '#F1F6FA'
-  },
-  {
-    name: 'BioPortal',
-    ui: 'https://bioportal.bioontology.org/',
-    color: '#234979'
-  },
-  {
-    name: 'SIFR BioPortal',
-    apikey: 'zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz',
-    color: '#74a9cb'
-  },
-  {
-    name: 'EcoPortal',
-    ui: 'https://ecoportal.lifewatch.eu/',
-    color: '#0F4E8A',
-    api: 'https://data.ecoportal.lifewatch.eu',
-    apikey: 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
-    'light-color': '#F0F5F6'
-  },
-  {
-    name: 'MedPortal',
-    ui: 'http://medportal.bmicc.cn/',
-    color: '#234979',
-  },
-  {
-    name: 'MatPortal',
-    ui: 'https://matportal.org/',
-    color: '#009574',
-  },
-  {
-    name: 'IndustryPortal',
-    ui: 'http://industryportal.enit.fr',
-    color: '#1c0f5d'
-  },
-  {
-    name: 'EarthPortal',
-    ui: 'https://earthportal.eu/',
-    color: '#1e2251',
-    api: 'https://data.earthportal.eu/',
-    apikey: "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
-    'light-color': '#F0F5F6'
-  },
-  {
-    name: 'BiodivPortal',
-    ui: 'https://biodivportal.gfbio.org/',
-    color: '#349696',
-    api: 'https://data.biodivportal.gfbio.org/',
-    apikey: "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-    'light-color': '#EBF5F5',
-  }
-]
-```
+
+From OntoPortal 3.6, an administrator connects the portal to the others from the web interface. There is no configuration file to edit.
+
+1. Sign in as an administrator and open **Administration**, then **Site Administration**.
+2. In the **Federated portals** panel, which lists the portals yours is connected to, click **Edit federated portals**.
+3. The form already lists the OntoPortal instances published in the [shared registry](https://ontoportal.org/portals.json). You cannot add another address. For each portal to connect to, paste the API key of the account you created on it (see above).
+4. Save. The panel now lists the connected portals, and a search shows the results of each of them next to yours.
+
+What the form checks:
+
+- The key is tested against the API of the target portal while you type. If a key is refused when you save, that portal is not added and a warning names it.
+- A portal is never offered to itself.
+- Only a portal that the registry itself lists as federated can turn federation on, and your portal is recognised by the host name of your site. If the form shows a warning instead of the prompt for API keys, your portal is not listed as federated yet: see [Joining the federation]({{ site.baseurl }}/administration-guide/joining/joining_the_federation).
+
+The connections are saved in the database of the web interface (the table `federated_portals`, with the API keys encrypted), so they stay in place when the portal restarts. The list of OntoPortal instances on the home page comes from the same registry.
+
+{: .note }
+Up to 3.5, the connections were set with the `$PORTALS_INSTANCES` variable of `config/bioportal_config_appliance.rb`. The web interface does not read it any more: enter the API keys again in the panel after upgrading.
 
 ## Setup the API
 In the configuration file `config/environments/appliance.rb` add/edit these lines.
